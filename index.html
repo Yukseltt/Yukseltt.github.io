@@ -19,7 +19,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Erhan Yüksel Turgut | Bilgisayar Mühendisi">
     <meta property="og:description"
-        content="RAG ve NLP, bilgisayarlı görü ve yayında olan mobil uygulamalar: projeler ve ölçülen sonuçlar.">
+        content="RAG ve NLP, bilgisayarlı görü ve yayında olan bir mobil uygulama: projeler ve ölçülen sonuçlar.">
     <meta property="og:image" content="https://www.erhanyukselturgut.com/images/my_photo.jpeg">
     <meta property="og:url" content="https://www.erhanyukselturgut.com/">
     <meta property="og:locale" content="tr_TR">
@@ -149,8 +149,8 @@
           </div>
           <div class="filtreler" role="group" aria-label="Proje filtreleri">
             <button type="button" class="filtre secili" data-filtre="hepsi" aria-pressed="true">Tümü (13)</button>
-            <button type="button" class="filtre" data-filtre="ai" aria-pressed="false">Yapay Zeka (9)</button>
-            <button type="button" class="filtre" data-filtre="app" aria-pressed="false">Mobil ve Web (4)</button>
+            <button type="button" class="filtre" data-filtre="ai" aria-pressed="false">Yapay Zeka (10)</button>
+            <button type="button" class="filtre" data-filtre="app" aria-pressed="false">Mobil ve Web (3)</button>
           </div>
         </div>
         <div class="izgara izgara-2 projeler">
@@ -163,7 +163,7 @@
             <p class="kapsam">Veri: FinanceBench</p>
             <p class="ozet">Finans belgelerinden kaynak göstererek cevap veren bir RAG hattı kurdum. Test sorularını sonuçlardan önce sabitledim ve her yöntemi önceden yazdığım ölçütle denedim.</p>
             <div class="metrikler metrik-uc">
-                <div class="metrik"><span class="metrik-deger">%43 → %63</span><span class="metrik-ad">Doğruluk, kilitli 51 soru</span></div>
+                <div class="metrik"><span class="metrik-deger">%43 → %63</span><span class="metrik-ad">Doğruluk, zayıf okuyucu</span></div>
                 <div class="metrik"><span class="metrik-deger">128</span><span class="metrik-ad">İnsan puanıyla kalibrasyon</span></div>
                 <div class="metrik"><span class="metrik-deger">%94,5</span><span class="metrik-ad">Yargıç-insan uyumu</span></div>
             </div>
@@ -208,7 +208,7 @@
                 <span class="cip">FP16</span>
             </div>
             <div class="proje-detay" id="detay-02" hidden>
-                <p>329 akademik dokümandan Ollama üzerinde çalışan Ministral-3:8b ile SQuAD v2.0 formatında 7.194 soru-cevap çiftlik sentetik veri seti ürettim. Cevapların bağlamdan birebir alıntı olmasını zorlayan prompt tasarımı ve doğrulama akışı kurdum.</p>
+                <p>329 akademik dokümandan Ollama üzerinde çalışan Ministral-3:8b ile SQuAD v2.0 formatında 7.194 soru-cevap çiftinden oluşan sentetik bir veri seti ürettim. Cevapların bağlamdan birebir alıntı olmasını zorlayan prompt tasarımı ve doğrulama akışı kurdum.</p>
                 <p>BGE-M3 embedding modelini MultipleNegativesRankingLoss ile fine-tune ederek 105 bağlamlık doğrulama korpusunda Recall@1'i 0.6406'dan 0.7482'ye çıkardım; pozitif ve negatif eşleşmelerin kosinüs benzerlik farkını 0.149'dan 0.362'ye, yani 2.4 katına genişlettim.</p>
                 <p>Sınırlı GPU belleğinde gradient checkpointing, gradient accumulation (4×8) ve FP16 ile effective batch size 32'yi koruyarak eğitimi tamamladım.</p>
             </div>
@@ -242,7 +242,7 @@
             </div>
             <div class="proje-detay" id="detay-13" hidden>
                 <p>Python ve FastAPI ile iş arama, aday arama ve araştırma akışlarını yazdım. Niyet sınıflandırmayı ve sonuçları birleştiren RRF'yi geliştirdim, ekibin reranker, embedding ve vektör deposu servislerini akışlara bağladım.</p>
-                <p>LLM ile sorgulanabilen vektör kayıt ekranını, değerlendirme betiğini ve Docker/Render dağıtımını yaptım. Ürün etkinlik sonunda canlıda sunuldu, 15 canlı senaryonun 14'ü tamamlandı.</p>
+                <p>LLM ile sorgulanabilen vektör kayıt ekranını, değerlendirme betiğini, Dockerfile'ı ve Render dağıtımını hazırladım. Ürün etkinlik sonunda canlıda sunuldu, 15 canlı senaryonun 14'ü tamamlandı.</p>
             </div>
             <div class="proje-alt">
               <div class="baglantilar">
@@ -315,7 +315,7 @@
             </div>
             <div class="proje-detay" id="detay-03" hidden>
                 <p>DETR ve Faster R-CNN'i aynı veri setinde eğitip karşılaştırdım; doğrulama kümesinde AP50 Faster R-CNN ile 0.91, DETR ile 0.67 oldu.</p>
-                <p>Sınıf dengesizliğine karşı Focal Loss ve Class-Balanced Loss'u beta taramasıyla denedim; Class-Balanced Loss duyarlılığı 0.84'e çıkardı.</p>
+                <p>Sınıf dengesizliğine karşı Focal Loss ve Class-Balanced Loss'u beta taramasıyla denedim; Class-Balanced Loss denemelerde en yüksek duyarlılığı (0.84) verdi, ama mAP@50'de taban modeli geçmedi.</p>
                 <p>YOLO ve RT-DETR modellerinin ONNX dönüşümünde ve fp16/int8 sürümlerinin üretiminde görev aldım.</p>
                 <div class="plakalar">
                   <figure class="plaka"><img src="images/sayzek_tespit_1.jpg" alt="Havadan termal görüntüde insan tespiti çıktısı" data-buyut data-alt="Havadan termal görüntüde insan tespiti çıktısı" loading="lazy"><figcaption>Termal tespit çıktısı</figcaption></figure>
@@ -354,7 +354,7 @@
             </div>
             <div class="proje-detay" id="detay-04" hidden>
                 <p>ResNet tarzı mimariyi yeniden kurarak oluşturduğum EytNet varyantlarını (V1, V1_High, V1_Opt, V2, V2_Opt) hazır omurgalar ve hibrit mimarilerle aynı veri setinde karşılaştırdım. 1.816 görüntülük test kümesinde en iyi sonucu EytNet_V1 verdi: F1 0.9950, AUC 0.9994. ImageNet ön eğitimli ResNet50 0.9416, DenseNet121 0.9497 F1 aldı.</p>
-                <p>V1'in üzerine Depthwise Separable Conv, SE Block, MixUp, SWA ve etiket yumuşatmayı birlikte ekleyen EytNet_V1_Opt varyantı daha iyi genellemedi; F1 0.9464'e düştü. Küçük veri setinde bu tekniklerin toplamı kapasiteyi fazla kısıtlayıp underfitting yarattı.</p>
+                <p>V1'in üzerine Depthwise Separable Conv, SE Block, MixUp, SWA, etiket yumuşatma ve kademeli öğrenmeyi birlikte ekleyen EytNet_V1_Opt varyantı daha iyi genellemedi; F1 0.9464'e düştü. Bunu, küçük veri setinde bu tekniklerin toplamının kapasiteyi fazla kısıtlamasına (underfitting) bağlıyorum.</p>
                 <p>Değerlendirmede doğruluk, kesinlik, duyarlılık, özgüllük, F1, Cohen's Kappa ve AUC birlikte raporlandı; tüm modeller aynı veri bölünmesi ve aynı protokolle ölçüldü. Çalışmanın TensorFlow ile yürüttüğüm ilk sürümü de depoda duruyor.</p>
             </div>
             <div class="proje-alt">
@@ -372,10 +372,10 @@
             </div>
             <h3>AutoLabel: Metin Komutuyla Veri Seti Üretimi</h3>
             <p class="kapsam">Kapsam: Metin komutuyla etiketleme</p>
-            <p class="ozet">Etiketlenmemiş bir görüntü klasöründen, yalnızca sınıf adlarını yazarak eğitime hazır nesne tespiti veri seti üretir. Elle kutu çizme adımını ortadan kaldırır.</p>
+            <p class="ozet">Etiketlenmemiş bir görüntü klasöründen, yalnızca sınıf adlarını yazarak eğitime hazır nesne tespiti veri seti üretir. Elle kutu çizme işini büyük ölçüde azaltır.</p>
             <div class="metrikler metrik-uc">
                 <div class="metrik"><span class="metrik-deger">2</span><span class="metrik-ad">Model zinciri</span></div>
-                <div class="metrik"><span class="metrik-deger">5</span><span class="metrik-ad">Çıktı formatı</span></div>
+                <div class="metrik"><span class="metrik-deger">YOLO</span><span class="metrik-ad">Çıktı formatı</span></div>
                 <div class="metrik"><span class="metrik-deger">0</span><span class="metrik-ad">Etiketli veri gereksinimi</span></div>
             </div>
             <div class="cipler">
@@ -383,10 +383,9 @@
                 <span class="cip">SAM2.1</span>
                 <span class="cip">Supervision</span>
                 <span class="cip">YOLO</span>
-                <span class="cip">COCO</span>
             </div>
             <div class="proje-detay" id="detay-05" hidden>
-                <p>Grounding DINO yazılan sınıf adlarını görüntüde arayıp kutuları çıkarır, SAM2.1 her kutuyu piksel maskesine çevirir, Supervision ile sonuç YOLOv8, COCO, Pascal VOC, CSV veya TFRecord formatına yazılır. Önceden eğitilmiş bir dedektöre veya etiketli veriye ihtiyaç duymaz.</p>
+                <p>Grounding DINO yazılan sınıf adlarını görüntüde arayıp kutuları çıkarır, SAM2.1 her kutuyu piksel maskesine çevirir, Supervision ile sonuç YOLO formatında train/val/test olarak yazılır. Önceden eğitilmiş bir dedektöre veya etiketli veriye ihtiyaç duymaz; çıktılar örnekleme ile elle kontrol edilmeli.</p>
                 <p>Tüm klasör işlenmeden önce küçük bir örneklemde eşik ayarı yapılır; etiketleme sonrası görsel doğrulama ve sınıf dağılımı raporu üretilir.</p>
             </div>
             <div class="proje-alt">
@@ -431,13 +430,14 @@
           <article class="kart proje" data-kategori="ai">
             <div class="proje-ust">
               <span class="hap">Görüntü işleme</span>
+              <span class="hap hap-notr">Kişisel proje</span>
             </div>
             <h3>DeskFinder: Masa Doluluk Tespiti</h3>
             <p class="kapsam">Model: YOLO · Kullanım: Kütüphane masaları</p>
-            <p class="ozet">Kütüphanede boş masa ararken kaybedilen zamanı ortadan kaldırmak için geliştirdim. Masa alanı içindeki nesneler YOLO ile gerçek zamanlı tespit edilir; kitap, dizüstü bilgisayar, çanta veya insan görülen masa dolu, görülmeyen masa boş olarak işaretlenir.</p>
+            <p class="ozet">Kütüphanede boş masa aramaya giden zamanı azaltmak için geliştirdim. Masa alanı içindeki nesneler YOLO ile gerçek zamanlı tespit edilir; insan, çanta, dizüstü bilgisayar, kitap, şişe veya fincan görülen masa dolu, görülmeyen masa boş olarak işaretlenir.</p>
             <div class="metrikler metrik-uc">
                 <div class="metrik"><span class="metrik-deger">2</span><span class="metrik-ad">Masa durumu</span></div>
-                <div class="metrik"><span class="metrik-deger">4</span><span class="metrik-ad">Takip edilen nesne</span></div>
+                <div class="metrik"><span class="metrik-deger">7</span><span class="metrik-ad">Takip edilen nesne sınıfı</span></div>
                 <div class="metrik"><span class="metrik-deger">config.json</span><span class="metrik-ad">Alan tanımları</span></div>
             </div>
             <div class="cipler">
@@ -448,8 +448,8 @@
                 <span class="cip">JSON</span>
             </div>
             <div class="proje-detay" id="detay-08" hidden>
-                <p>Masa alanları config.json dosyasında kalıcı olarak saklanır ve düzenleme modu sayesinde yeniden çizilebilir. Nesne doğruluk eşikleri ayarlanarak algılama hassasiyeti kontrol edilir.</p>
-                <p>Yalnızca masa bölgesi içindeki nesneler işaretlendiği için görüntü sade kalır ve kullanıcı salona girmeden önce boş masaları görebilir.</p>
+                <p>Masa alanları config.json dosyasında kalıcı olarak saklanır ve düzenleme modu sayesinde yeniden çizilebilir. Tespit güven eşiği (varsayılan 0.40) ayarlanarak algılama hassasiyeti kontrol edilir.</p>
+                <p>Yalnızca masa bölgesi içindeki nesneler işaretlendiği için görüntü sade kalır. Hedef, girişteki bir ekranda boş masaları göstermek.</p>
                 <div class="plakalar">
                   <figure class="plaka"><img src="images/deskfinder_1.jpg" alt="DeskFinder masa alanı tespiti" data-buyut data-alt="DeskFinder: masa alanı tespiti" loading="lazy"><figcaption>Masa alanı tespiti</figcaption></figure>
                   <figure class="plaka"><img src="images/deskfinder_2.jpg" alt="DeskFinder nesne etiketleme" data-buyut data-alt="DeskFinder: nesne etiketleme" loading="lazy"><figcaption>Nesne etiketleme</figcaption></figure>
@@ -465,7 +465,7 @@
             </div>
           </article>
 
-          <article class="kart proje" data-kategori="app">
+          <article class="kart proje" data-kategori="ai">
             <div class="proje-ust">
               <span class="hap">Optimizasyon</span>
               <span class="hap hap-notr">Kişisel proje</span>
@@ -484,7 +484,7 @@
                 <span class="cip">Sinir ağları</span>
             </div>
             <div class="proje-detay" id="detay-07" hidden>
-                <p>Oyuncu verisinden başarım tahmini yapan model ile bütçe ve formasyon kısıtlarını gözeten genetik algoritma birlikte çalışır; sonuç Streamlit arayüzünde etkileşimli olarak sunulur.</p>
+                <p>Oyuncunun piyasa değerini tahmin eden model (Random Forest, Gradient Boosting, XGBoost), sentetik veriyle eğitilmiş bir sinerji ağı ve bütçe ile formasyon kısıtlarını gözeten genetik algoritma birlikte çalışır; sonuç Streamlit arayüzünde etkileşimli olarak sunulur.</p>
             </div>
             <div class="proje-alt">
               <div class="baglantilar">
@@ -535,14 +535,15 @@
           <article class="kart proje" data-kategori="app">
             <div class="proje-ust">
               <span class="hap">Mobil uygulama</span>
+              <span class="hap hap-notr">Ekip projesi</span>
             </div>
             <h3>Akıllı Kampüs: Olay Bildirim Sistemi</h3>
-            <p class="kapsam">Kapsam: Ekip projesi · Roller: User, Admin, Super Admin</p>
+            <p class="kapsam">Roller: User, Admin, Super Admin</p>
             <p class="ozet">Üniversite kampüsünde meydana gelen acil sağlık durumları, güvenlik ihlalleri ve çevresel problemlerin mobil uygulama üzerinden raporlanmasını sağlar. Sözlü bildirim yerine konum tabanlı ve görsel destekli bir altyapı sunar; kullanıcılar olayları kampüs haritası üzerinde görüntüler ve bildirim durumunu takip eder.</p>
             <div class="metrikler metrik-uc">
                 <div class="metrik"><span class="metrik-deger">3</span><span class="metrik-ad">Kullanıcı rolü</span></div>
-                <div class="metrik"><span class="metrik-deger">8</span><span class="metrik-ad">Belgelenen ekran</span></div>
-                <div class="metrik"><span class="metrik-deger">4</span><span class="metrik-ad">Servis katmanı</span></div>
+                <div class="metrik"><span class="metrik-deger">8</span><span class="metrik-ad">Ekran görüntüsü</span></div>
+                <div class="metrik"><span class="metrik-deger">Flutter</span><span class="metrik-ad">Mobil uygulama</span></div>
             </div>
             <div class="cipler">
                 <span class="cip">Flutter</span>
@@ -552,8 +553,8 @@
             </div>
             <div class="proje-detay" id="detay-10" hidden>
                 <p>Sistem mimarisi üç rol üzerine kurulu. Kullanıcı yeni bildirim oluşturur ve haritada olayları görür. Admin, kendi üniversitesine ait bildirimleri yönetir ve acil uyarı gönderir. Super Admin, tüm üniversiteler genelinde kullanıcı ve bildirim yönetimini yürütür.</p>
-                <p>Uygulama çoklu platform desteği için Flutter ile geliştirildi. Sunucu tarafında Node.js ile asenkron çalışan bir API mimarisi kuruldu, kullanıcı ve bildirim verileri MSSQL üzerinde saklanıyor, bildirimlere eklenen görseller Firebase Storage üzerinde tutuluyor.</p>
-                <p>Bu projede mobil uygulamanın kullanıcı arayüzünü geliştirdim, MSSQL veritabanı yapısını kurdum ve Node.js API servislerini mobil uygulamaya entegre ettim.</p>
+                <p>Uygulama çoklu platform desteği için Flutter ile geliştirildi. Sunucu tarafında Node.js API'si ve MSSQL veritabanı kullanılıyor; bildirimlere eklenen görseller Firebase Storage üzerinde tutuluyor.</p>
+                <p>Ekipte API bağlantılarını, üniversite admin ekranlarını ve arayüzün bir kısmını geliştirdim; MSSQL veritabanı yapısını kurdum ve son kararlı sürümü hazırladım.</p>
                 <div class="plakalar">
                   <figure class="plaka"><img src="images/akillikampus_1.jpeg" alt="Akıllı Kampüs kullanıcı ana sayfası" data-buyut data-alt="Akıllı Kampüs: kullanıcı ana sayfası" loading="lazy"><figcaption>Kullanıcı ana sayfası</figcaption></figure>
                   <figure class="plaka"><img src="images/akillikampus_4.jpeg" alt="Akıllı Kampüs kampüs haritası" data-buyut data-alt="Akıllı Kampüs: kampüs haritası" loading="lazy"><figcaption>Kampüs haritası</figcaption></figure>
@@ -596,8 +597,8 @@
                 <span class="cip">GraphQL</span>
             </div>
             <div class="proje-detay" id="detay-11" hidden>
-                <p>Veri saklama katmanında MongoDB kullandım, böylece esnek ve ölçeklenebilir bir veri yapısı elde ettim. Görsel ve medya dosyalarının yönetimi için Cloudinary entegrasyonu kurdum; dosya yükleme, optimizasyon ve hızlı erişim bu katman üzerinden çalışıyor.</p>
-                <p>GraphQL API desteğiyle esnek veri erişimi sundum. Ön yüzde dinamik sayfa yönlendirmeleri, hızlı arama ve sayfalama gibi özellikler yer alıyor. Kodun sürdürülebilirliği için component tabanlı mimari ve kapsamlı testler kullandım.</p>
+                <p>İçerik verisini MongoDB'de tuttum. Görsel ve medya dosyalarının yönetimi için Cloudinary entegrasyonu kurdum; dosya yükleme ve optimizasyon bu katman üzerinden çalışıyor.</p>
+                <p>GraphQL API ile veri erişimi sundum. Ön yüzde dinamik sayfa yönlendirmeleri, arama ve sayfalama var; component tabanlı bir yapı kurdum.</p>
                 <div class="plakalar">
                   <figure class="plaka"><img src="images/dyt-1.jpg" alt="Diyetisyen blog ana sayfası" data-buyut data-alt="Diyetisyen blog: ana sayfa" loading="lazy"><figcaption>Ana sayfa</figcaption></figure>
                   <figure class="plaka"><img src="images/dyt-2.jpg" alt="Blog yazısı detay sayfası" data-buyut data-alt="Diyetisyen blog: yazı detay sayfası 1" loading="lazy"><figcaption>Yazı detayı</figcaption></figure>
