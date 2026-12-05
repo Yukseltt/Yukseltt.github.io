@@ -29,12 +29,13 @@
     <meta name="twitter:title" content="Erhan Yüksel Turgut | Bilgisayar Mühendisi">
     <meta name="twitter:description" content="Makine öğrenmesi, görüntü işleme ve mobil uygulama projelerim.">
     <meta name="twitter:image" content="https://www.erhanyukselturgut.com/images/my_photo.jpeg">
-
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Text:wght@500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0,0&display=block" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
     <!-- Yapısal veri (Google için Person şeması) -->
@@ -57,1262 +58,599 @@
 </head>
 
 <body>
-
-    <header>
-        <div class="sayfa">
-            <div class="kunye-ad">Erhan Yüksel Turgut</div>
-            <nav aria-label="Sayfa içi gezinme">
-                <ul>
-                    <li><a href="#kunye">Hakkımda</a></li>
-                    <li><a href="#calisma">Neler Yapıyorum</a></li>
-                    <li><a href="#kayitlar">Projeler</a></li>
-                    <li><a href="#kayitdisi">Yarışmalar</a></li>
-                    <li><a href="#iletisim">İletişim</a></li>
-                    <li><a href="CV_ErhanYukselTurgut.pdf" download>CV.pdf</a></li>
-                </ul>
-            </nav>
-            <div class="ilerleme" id="ilerleme" aria-hidden="true"></div>
-        </div>
-    </header>
-
-    <main>
-
-        <!-- 00 HAKKIMDA -->
-        <section id="kunye" class="kunye" data-sonraki="01">
-            <div class="sayfa kunye-govde">
-                <div>
-                    <img src="images/my_photo.jpeg" alt="Erhan Yüksel Turgut" class="portre" data-buyut
-                        data-alt="Erhan Yüksel Turgut">
-                    
-                </div>
-
-                <div>
-                    <h1>Erhan Yüksel Turgut</h1>
-                    <p class="unvan">Bilgisayar Mühendisi</p>
-                    <p class="ozet">Yayında olan mobil uygulamalar, derin öğrenme ve görüntü işleme çalışmaları geliştirdim. Aşağıda her birinin ne yaptığını ve ölçülen sonuçlarını bulabilirsin.</p>
-                    <div class="hero-butonlar">
-                        <a class="dugme dugme-ana" href="CV_ErhanYukselTurgut.pdf" download>CV indir</a>
-                        <a class="dugme" href="#kayitlar">Projelere bak</a>
-                    </div>
-
-                    <table class="kunye-tablo">
-                        <tbody>
-                            <tr>
-                                <th scope="row">Okul</th>
-                                <td>Atatürk Üniversitesi, Bilgisayar Mühendisliği</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">İlgi alanları</th>
-                                <td>Makine öğrenmesi, görüntü işleme, mobil uygulama, web</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Yayında</th>
-                                <td>Mediko: App Store ve Google Play / dytlalenurkacar.com</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
-
-        <!-- 01 NELER YAPIYORUM -->
-        <section id="calisma" class="bolum bolum-koyu" data-sonraki="02">
-            <div class="sayfa">
-                <div class="bolum-basi">
-                    <div class="bolum-no">01 / Neler Yapıyorum</div>
-                    <h2>Teorik bilgiyi çalışan bir sisteme dönüştürmek</h2>
-                </div>
-
-                <div class="iki-sutun">
-                    <div class="yan-not">
-                        <strong>Diller</strong>
-                        Python, Dart,<br>TypeScript, SQL
-                        <br>
-                        <strong>Kütüphaneler</strong>
-                        TensorFlow, OpenCV,<br>Albumentations, Ultralytics
-                        <br>
-                        <strong>Platformlar</strong>
-                        Flutter, iOS, Android,<br>Node.js, Next.js
-                        <br>
-                        <strong>Veri</strong>
-                        MSSQL, MongoDB,<br>Firebase Storage
-                    </div>
-
-                    <div>
-                        <p>
-                            Makine öğrenmesi ve görüntü işleme üzerine çalışıyorum. MR görüntüsü sınıflandırma
-                            çalışmasında yaklaşık 9.500 görüntüyle transfer öğrenme tabanlı hibrit bir mimariyi,
-                            sıfırdan tasarladığım EYTV10 modeliyle karşılaştırdım. DeskFinder projesinde YOLO tabanlı
-                            nesne tespitini kütüphane masalarının doluluk durumuna bağladım.
-                        </p>
-                        <p>
-                            İlgilendiğim diğer alan mobil uygulama geliştirme. ATAUNI OBS mobil uygulamasının bir
-                            klonunu, Mediko: Yemek &amp; Bakiye uygulamasını ve üç rollü Akıllı Kampüs bildirim
-                            sistemini geliştirdim. Mediko, öğrencilerin günlük yemek menüsünü ve kart bakiyesini
-                            sorgulamasını sağlıyor; App Store ve Google Play üzerinde ücretsiz olarak yayında.
-                        </p>
-                        <p>
-                            Web tarafında Next.js ve TypeScript ile Payload CMS üzerine kurulu bir diyetisyen blog
-                            platformu geliştirdim. Platform dytlalenurkacar.com adresinde canlıda çalışıyor.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 02 KAYITLAR -->
-        <section id="kayitlar" class="bolum" data-sonraki="03">
-            <div class="sayfa">
-                <div class="bolum-basi">
-                    <div class="bolum-no">02 / Projeler</div>
-                    <h2>11 proje ve ölçtüğüm sonuçlar</h2>
-                </div>
-
-                <div class="kayitlar">
-
-                    <!-- Kayıt 01 -->
-                    <article class="kayit belirir">
-                        <img class="kapak" src="images/perasoft_kalite_hiz.png" alt="Ultrason segmentasyonunda üç mimarinin kalite ve hız karşılaştırması" data-buyut data-alt="Ultrason segmentasyonunda üç mimarinin kalite ve hız karşılaştırması" loading="lazy">
-                        <div class="ray">
-                            <span class="no">01</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Medikal görüntü analizi</dd>
-                                <dt>Durum</dt>
-                                <dd>Staj çalışması</dd>
-                                <dt>Kapsam</dt>
-                                <dd>Mamografi, ultrason, MR</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>PyTorch, TensorRT</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>Medikal Görüntüde Tespit, Segmentasyon ve Gerçek Zamanlı Çıkarım</h3>
-                            <p class="kayit-ozet">
-                                PeraSoft stajında mamografi, meme ultrasonu ve beyin MR verilerinde tespit, segmentasyon ve sınıflandırma modelleri geliştirdim. Beş alt proje, her biri kendi sonuç raporuyla.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">0.76</span>
-                                    <span class="ad">RF-DETR mAP@50</span>
-                                </div>
-                                <div>
-                                    <span class="deger">90.7</span>
-                                    <span class="ad">FPS, SegFormer-B0</span>
-                                </div>
-                                <div>
-                                    <span class="deger">385→138 ms</span>
-                                    <span class="ad">Vaka başına süre</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-01">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-01">
-                                <p>
-                                    Kitle lezyonu tespitinde RF-DETR, YOLO11 ve YOLO26'yı aynı veri bölünmesiyle karşılaştırdım; RF-DETR mAP@50 0.7551 ve 0.815 duyarlılıkla öne çıktı. Meme yoğunluğu segmentasyonunda altı modeli sabit protokolle eğittim, en iyi sonucu U-Net + ResNet34 verdi (Dice 0.8059).
-                                </p>
-                                <p>
-                                    Ultrason segmentasyonunda üç mimariyi üçer tohumla, toplam dokuz koşuda ölçtüm. SegFormer-B0 90.7 FPS ile gerçek zamanlı hattı taşıyor ve YOLOv11n-Seg'e üstünlüğü istatistiksel olarak anlamlı çıktı (+0.035 Dice, p = 0.003).
-                                </p>
-                                <p>
-                                    MR inme segmentasyonunda önce zamanın nereye gittiğini ölçtüm. Sürenin dörtte üçü ön işlemeye gidiyordu; yeniden örnekleme ve beyin maskesini GPU'ya taşıyınca vaka başına süre 385 ms'den 138 ms'ye indi. ONNX ve TensorRT izole ölçümde hızlı görünmelerine rağmen gerçek hatta kazanç vermediği için yığından çıkardım.
-                                </p>
-
-                                <div class="plakalar">
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/perasoft_kalite_hiz.png" alt="Ultrason segmentasyonunda üç mimarinin kalite ve hız karşılaştırması"
-                                                data-buyut data-alt="Ultrason segmentasyonunda üç mimarinin kalite ve hız karşılaştırması" loading="lazy">
-                                            <figcaption>Kalite–hız karşılaştırması</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/perasoft_gecikme.png" alt="İnme segmentasyonunda gecikme optimizasyonu basamakları"
-                                                data-buyut data-alt="İnme segmentasyonunda gecikme optimizasyonu basamakları" loading="lazy">
-                                            <figcaption>Gecikme merdiveni</figcaption>
-                                        </figure>
-                                    </div>
-                                </div>
-
-                                <p class="etiketler">PyTorch / RF-DETR / SegFormer / U-Net / ONNX / TensorRT / Albumentations</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/mamografi" target="_blank" rel="noopener">Depo ve sonuç raporları</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 02 -->
-                    <article class="kayit belirir kapaksiz">
-                        <div class="ray">
-                            <span class="no">02</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>RAG / bilgi erişimi</dd>
-                                <dt>Durum</dt>
-                                <dd>Bitirme projesi</dd>
-                                <dt>Kapsam</dt>
-                                <dd>3 kişilik ekip</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>PyTorch, Sentence-Transformers</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>Local Deep Research: Yerel Ağda Çalışan Araştırma Motoru</h3>
-                            <p class="kayit-ozet">
-                                Kurumsal veri gizliliğini koruyan, tamamen yerel ağda çalışan RAG tabanlı araştırma motoru. Ekipte veri üretimi ve embedding modeli tarafını üstlendim.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">7.194</span>
-                                    <span class="ad">Sentetik QA çifti</span>
-                                </div>
-                                <div>
-                                    <span class="deger">%64 → %75</span>
-                                    <span class="ad">Recall@1</span>
-                                </div>
-                                <div>
-                                    <span class="deger">2.4×</span>
-                                    <span class="ad">Pozitif-negatif ayrışma</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-02">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-02">
-                                <p>
-                                    329 akademik dokümandan Ollama üzerinde çalışan Ministral-3:8b ile SQuAD v2.0 formatında 7.194 soru-cevap çiftlik sentetik veri seti ürettim. Cevapların bağlamdan birebir alıntı olmasını zorlayan prompt tasarımı ve doğrulama akışı kurdum.
-                                </p>
-                                <p>
-                                    BGE-M3 embedding modelini MultipleNegativesRankingLoss ile fine-tune ederek Recall@1'i 0.6406'dan 0.7482'ye çıkardım; pozitif ve negatif eşleşmelerin kosinüs benzerlik farkını 0.149'dan 0.362'ye, yani 2.4 katına genişlettim.
-                                </p>
-                                <p>
-                                    Sınırlı GPU belleğinde gradient checkpointing, gradient accumulation (4×8) ve FP16 ile effective batch size 32'yi koruyarak eğitimi tamamladım. Aynı veri setiyle bge-large-en-v1.5 modelini hard negative mining ile eğitip iki modeli karşılaştırdım.
-                                </p>
-
-                                <p class="etiketler">PyTorch / Sentence-Transformers / BGE-M3 / Ollama / SQuAD / FP16</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/Local_deep_research" target="_blank" rel="noopener">Depo</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 03 -->
-                    <article class="kayit belirir">
-                        <img class="kapak" src="images/sayzek_tespit_1.jpg" alt="Havadan termal görüntüde insan tespiti çıktısı" data-buyut data-alt="Havadan termal görüntüde insan tespiti çıktısı" loading="lazy">
-                        <div class="ray">
-                            <span class="no">03</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Uç cihaz nesne tespiti</dd>
-                                <dt>Durum</dt>
-                                <dd>Ar-Ge programı</dd>
-                                <dt>Kapsam</dt>
-                                <dd>SAYZEK ATP</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>PyTorch, ONNX, TensorRT</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>Uç Cihazlar İçin Optimize Nesne Tespit Modelleri</h3>
-                            <p class="kayit-ozet">
-                                Savunma Sanayii Başkanlığı SAYZEK ATP programında, havadan çekilmiş termal ve RGB görüntülerde insan ve araç tespiti yapan modellerin eğitimi, sıkıştırılması ve uç cihaz ölçümü.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">0.81</span>
-                                    <span class="ad">mAP@50</span>
-                                </div>
-                                <div>
-                                    <span class="deger">~40</span>
-                                    <span class="ad">FPS, Jetson Orin</span>
-                                </div>
-                                <div>
-                                    <span class="deger">5</span>
-                                    <span class="ad">Budanmış mimari</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-03">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-03">
-                                <p>
-                                    İki dedektör mimarisini (DETR-ResNet50 ve Faster R-CNN) aynı veri setinde eğitip karşılaştırdım; Faster R-CNN ile mAP@[.50:.95] 0.53 ve AP50 0.91 elde ederek DETR'in üzerine çıktım. Nesne boyutuna göre başarım kırılımı çıkararak model seçimini küçük nesne performansı üzerinden gerekçelendirdim.
-                                </p>
-                                <p>
-                                    Sınıf dengesizliğine karşı Focal Loss ve Class-Balanced Loss uygulamalarını yazıp taban modelle karşılaştırdım. Class-Balanced Loss duyarlılığı 0.84'e çıkarıyor, ancak mAP@50'de taban modeli geçmiyor.
-                                </p>
-                                <p>
-                                    Eğitilen modelleri uç cihaza taşımak için ONNX dönüşüm ve TensorRT motor üretim hattını kurdum: YOLO için FP16 ve INT8 kalibrasyonlu motor üretimi, Faster R-CNN ve RT-DETR için ONNX Runtime TensorRT sağlayıcısı ve motor önbellekleme.
-                                </p>
-
-                                <div class="plakalar">
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/sayzek_tespit_1.jpg" alt="Havadan termal görüntüde insan tespiti çıktısı"
-                                                data-buyut data-alt="Havadan termal görüntüde insan tespiti çıktısı" loading="lazy">
-                                            <figcaption>Termal tespit çıktısı</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/sayzek_tespit_2.jpg" alt="RGB-termal veri setinde tespit çıktısı"
-                                                data-buyut data-alt="RGB-termal veri setinde tespit çıktısı" loading="lazy">
-                                            <figcaption>RGB-T tespit çıktısı</figcaption>
-                                        </figure>
-                                    </div>
-                                </div>
-
-                                <p class="etiketler">PyTorch / YOLO / RT-DETR / Faster R-CNN / ONNX / TensorRT / Jetson Orin</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/CNN-models-optimized-to-run-on-edge-devices" target="_blank" rel="noopener">Depo</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 04 -->
-                    <article class="kayit belirir kapaksiz">
-                        <div class="ray">
-                            <span class="no">04</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Derin öğrenme</dd>
-                                <dt>Veri</dt>
-                                <dd>~9.500 MR görüntüsü</dd>
-                                <dt>Sınıf</dt>
-                                <dd>tumor / no tumor</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>PyTorch, Albumentations</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>MR Görüntülerinden Beyin Tümörü Analizi</h3>
-                            <p class="kayit-ozet">
-                                Sıfırdan tasarladığım EytNet ailesini hazır omurgalar ve hibrit mimarilerle aynı veri
-                                setinde karşılaştırdım. On iki model eğitildi; en iyi sonucu EytNet_V1 verdi.</p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">0.9950</span>
-                                    <span class="ad">F1-Score</span>
-                                </div>
-                                <div>
-                                    <span class="deger">12</span>
-                                    <span class="ad">Karşılaştırılan model</span>
-                                </div>
-                                <div>
-                                    <span class="deger">0.9994</span>
-                                    <span class="ad">AUC</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-04">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-04">
-                                <p>
-                                    Sıfırdan tasarladığım EytNet ailesini (V1, V1_High, V1_Opt, V2, V2_Opt) hazır
-                                    omurgalar ve hibrit mimarilerle aynı veri setinde karşılaştırdım. Toplam on iki
-                                    model eğitildi; en iyi sonucu EytNet_V1 verdi: F1 0.9950, AUC 0.9994. Bu sonuç,
-                                    ImageNet ön eğitimli ResNet50 (0.9416) ve DenseNet121'in (0.9497) belirgin
-                                    biçimde üzerinde.
-                                </p>
-                                <p>
-                                    V1'in üzerine Depthwise Separable Conv, SE Block,
-                                    MixUp, SWA ve etiket yumuşatmayı birlikte ekleyen EytNet_V1_Opt varyantı daha iyi
-                                    genellemedi; F1 0.9464'e düştü. Küçük veri setinde bu tekniklerin toplamı
-                                    kapasiteyi fazla kısıtlayıp underfitting yarattı.
-                                </p>
-                                <p>
-                                    Değerlendirmede doğruluk, kesinlik, duyarlılık, özgüllük, F1, Cohen's Kappa ve
-                                    AUC birlikte raporlandı; tüm modeller aynı veri bölünmesi ve aynı protokolle
-                                    ölçüldü. Çalışmanın TensorFlow ile yürüttüğüm ilk sürümü de depoda duruyor.
-                                </p>
-
-                                <p class="etiketler">PyTorch / Albumentations / EytNet / SE Block / MixUp / SWA</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/mr_analyze" target="_blank"
-                                        rel="noopener">GitHub: mr_analyze</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 05 -->
-                    <article class="kayit belirir kapaksiz">
-                        <div class="ray">
-                            <span class="no">05</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Veri etiketleme aracı</dd>
-                                <dt>Durum</dt>
-                                <dd>Açık kaynak</dd>
-                                <dt>Kapsam</dt>
-                                <dd>Metin komutuyla etiketleme</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>Grounding DINO, SAM2</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>AutoLabel: Metin Komutuyla Veri Seti Üretimi</h3>
-                            <p class="kayit-ozet">
-                                Etiketlenmemiş bir görüntü klasöründen, yalnızca sınıf adlarını yazarak eğitime hazır nesne tespiti veri seti üretir. Elle kutu çizme adımını ortadan kaldırır.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">2</span>
-                                    <span class="ad">Model zinciri</span>
-                                </div>
-                                <div>
-                                    <span class="deger">5</span>
-                                    <span class="ad">Çıktı formatı</span>
-                                </div>
-                                <div>
-                                    <span class="deger">0</span>
-                                    <span class="ad">Etiketli veri gereksinimi</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-05">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-05">
-                                <p>
-                                    Grounding DINO yazılan sınıf adlarını görüntüde arayıp kutuları çıkarır, SAM2.1 her kutuyu piksel maskesine çevirir, Supervision ile sonuç YOLOv8, COCO, Pascal VOC, CSV veya TFRecord formatına yazılır. Önceden eğitilmiş bir dedektöre veya etiketli veriye ihtiyaç duymaz.
-                                </p>
-                                <p>
-                                    Tüm klasör işlenmeden önce küçük bir örneklemde eşik ayarı yapılır; etiketleme sonrası görsel doğrulama ve sınıf dağılımı raporu üretilir.
-                                </p>
-
-                                <p class="etiketler">Grounding DINO / SAM2.1 / Supervision / YOLO / COCO</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/Auto_Labeler" target="_blank" rel="noopener">Depo</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 06 -->
-                    <article class="kayit belirir kapaksiz">
-                        <div class="ray">
-                            <span class="no">06</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Doğal dil işleme</dd>
-                                <dt>Durum</dt>
-                                <dd>Açık kaynak</dd>
-                                <dt>Kapsam</dt>
-                                <dd>Türkçe ve İngilizce</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>Python, Ollama</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>Text Humanizer: Yerel Çalışan Metin İnsanlaştırıcı</h3>
-                            <p class="kayit-ozet">
-                                Yapay zekâ üretimi metinleri yeniden yazan, yerel çalışan araç. Kural tabanlı kipler
-                                internet bağlantısı gerektirmez.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">118</span>
-                                    <span class="ad">Geçen test</span>
-                                </div>
-                                <div>
-                                    <span class="deger">2</span>
-                                    <span class="ad">Desteklenen dil</span>
-                                </div>
-                                <div>
-                                    <span class="deger">0</span>
-                                    <span class="ad">Dış servis çağrısı</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-06">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-06">
-                                <p>
-                                    LLM çıkarımı için Ollama kullanır; kural tabanlı modlarda hiçbir ağ bağlantısı gerekmez. Türkçe ve İngilizce metinlerde yapay zekâ kalıplarını tespit edip yeniden yazar.
-                                </p>
-                                <p>
-                                    Proje MIT lisansıyla yayımlanmıştır ve 118 testlik bir test takımıyla birlikte gelir.
-                                </p>
-
-                                <p class="etiketler">Python / Ollama / NLP / CLI</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/text_humanize" target="_blank" rel="noopener">Depo</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 07 -->
-                    <article class="kayit belirir kapaksiz">
-                        <div class="ray">
-                            <span class="no">07</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Optimizasyon</dd>
-                                <dt>Durum</dt>
-                                <dd>Kişisel proje</dd>
-                                <dt>Kapsam</dt>
-                                <dd>Web uygulaması</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>Python, Streamlit</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>FC26 Squad Optimizer</h3>
-                            <p class="kayit-ozet">
-                                Bütçe ve formasyon kısıtları altında en iyi futbol kadrosunu kuran interaktif uygulama. Makine öğrenmesi, sinir ağları ve genetik algoritmayı birlikte kullanır.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">3</span>
-                                    <span class="ad">Birleştirilen yöntem</span>
-                                </div>
-                                <div>
-                                    <span class="deger">2</span>
-                                    <span class="ad">Kısıt türü</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-07">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-07">
-                                <p>
-                                    Oyuncu verisinden başarım tahmini yapan model ile bütçe ve formasyon kısıtlarını gözeten genetik algoritma birlikte çalışır; sonuç Streamlit arayüzünde etkileşimli olarak sunulur.
-                                </p>
-
-                                <p class="etiketler">Python / Streamlit / Genetik algoritma / Sinir ağları</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/fc26_squad_optimizer" target="_blank" rel="noopener">Depo</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 08 -->
-                    <article class="kayit belirir">
-                        <img class="kapak" src="images/deskfinder_1.jpg" alt="DeskFinder masa alanı tespiti" data-buyut data-alt="DeskFinder masa alanı tespiti" loading="lazy">
-                        <div class="ray">
-                            <span class="no">08</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Görüntü işleme</dd>
-                                <dt>Model</dt>
-                                <dd>YOLO</dd>
-                                <dt>Kullanım</dt>
-                                <dd>Kütüphane masaları</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>Python, OpenCV</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>DeskFinder: Masa Doluluk Tespiti</h3>
-                            <p class="kayit-ozet">
-                                Kütüphanede boş masa ararken kaybedilen zamanı ortadan kaldırmak için geliştirdim.
-                                Masa alanı içindeki nesneler YOLO ile gerçek zamanlı tespit edilir; kitap, dizüstü
-                                bilgisayar, çanta veya insan görülen masa dolu, görülmeyen masa boş olarak
-                                işaretlenir.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">2</span>
-                                    <span class="ad">Masa durumu</span>
-                                </div>
-                                <div>
-                                    <span class="deger">4</span>
-                                    <span class="ad">Takip edilen nesne</span>
-                                </div>
-                                <div>
-                                    <span class="deger">config.json</span>
-                                    <span class="ad">Alan tanımları</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-08">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-08">
-                                <p>
-                                    Masa alanları config.json dosyasında kalıcı olarak saklanır ve düzenleme modu
-                                    sayesinde yeniden çizilebilir. Nesne doğruluk eşikleri ayarlanarak algılama
-                                    hassasiyeti kontrol edilir.
-                                </p>
-                                <p>
-                                    Yalnızca masa bölgesi içindeki nesneler işaretlendiği için görüntü sade kalır ve
-                                    kullanıcı salona girmeden önce boş masaları görebilir.
-                                </p>
-
-                                <div class="plakalar">
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/deskfinder_1.jpg" alt="DeskFinder masa alanı tespiti"
-                                                data-buyut data-alt="DeskFinder: masa alanı tespiti" loading="lazy">
-                                            <figcaption>Masa alanı tespiti</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/deskfinder_2.jpg" alt="DeskFinder nesne etiketleme"
-                                                data-buyut data-alt="DeskFinder: nesne etiketleme" loading="lazy">
-                                            <figcaption>Nesne etiketleme</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/deskfinder_3.jpg" alt="DeskFinder doluluk durumu"
-                                                data-buyut data-alt="DeskFinder: doluluk durumu" loading="lazy">
-                                            <figcaption>Doluluk durumu</figcaption>
-                                        </figure>
-                                    </div>
-                                </div>
-
-                                <p class="etiketler">Python / OpenCV / YOLO / NumPy / JSON</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/DeskFinder" target="_blank"
-                                        rel="noopener">GitHub: DeskFinder</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 09 -->
-                    <article class="kayit belirir">
-                        <img class="kapak" src="images/mediko_1.jpeg" alt="Mediko günlük yemek menüsü ekranı" data-buyut data-alt="Mediko günlük yemek menüsü ekranı" loading="lazy">
-                        <div class="ray">
-                            <span class="no">09</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Mobil uygulama</dd>
-                                <dt>Durum</dt>
-                                <dd>Yayında</dd>
-                                <dt>Platform</dt>
-                                <dd>iOS, Android</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>Flutter, Dart</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>Mediko: Yemek &amp; Bakiye</h3>
-                            <p class="kayit-ozet">
-                                Öğrencilerin günlük yemek menüsünü görüntülemesi ve kart bakiyesini sorgulaması için
-                                Flutter ile geliştirdiğim uygulama. Bakiye sorgulama, okulun mevcut sistemine entegre
-                                çalışır ve güncel hesap bilgisini anlık olarak getirir.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">200+</span>
-                                    <span class="ad">Aktif kullanıcı</span>
-                                </div>
-                                <div>
-                                    <span class="deger">2</span>
-                                    <span class="ad">Mağaza</span>
-                                </div>
-                                <div>
-                                    <span class="deger">0 ₺</span>
-                                    <span class="ad">Kullanım bedeli</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-09">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-09">
-                                <p>
-                                    Bakiye yetersiz olduğunda uygulama kullanıcıyı uyarır ve bakiye yükleme sayfasına
-                                    yönlendirir. Yemek menüleri okulun web sitesinden HTML ayrıştırma yöntemiyle anlık
-                                    olarak çekilir, böylece içerik manuel müdahale olmadan güncel kalır.
-                                </p>
-                                <p>
-                                    Uygulama iOS ve Android üzerinde aynı Flutter kod tabanından yayınlanıyor ve 200'ün
-                                    üzerinde öğrenci tarafından aktif olarak kullanılıyor.
-                                </p>
-
-                                <div class="plakalar">
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/mediko_1.jpeg" alt="Mediko günlük yemek menüsü ekranı"
-                                                data-buyut data-alt="Mediko: günlük yemek menüsü ekranı" loading="lazy">
-                                            <figcaption>Günlük menü ekranı</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/mediko_2.jpeg" alt="Mediko bakiye sorgulama ekranı"
-                                                data-buyut data-alt="Mediko: bakiye sorgulama ekranı" loading="lazy">
-                                            <figcaption>Bakiye sorgulama ekranı</figcaption>
-                                        </figure>
-                                    </div>
-                                </div>
-
-                                <p class="etiketler">Flutter / Dart / iOS / Android / HTML ayrıştırma</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://apps.apple.com/tr/app/mediko-yemek-bakiye/id6753680225?l=tr"
-                                        target="_blank" rel="noopener">App Store</a>
-                                    <a href="https://play.google.com/store/apps/details?id=com.erhanyukselturgut.mediko"
-                                        target="_blank" rel="noopener">Google Play</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 10 -->
-                    <article class="kayit belirir">
-                        <img class="kapak" src="images/akillikampus_1.jpeg" alt="Akıllı Kampüs kullanıcı ana sayfası" data-buyut data-alt="Akıllı Kampüs kullanıcı ana sayfası" loading="lazy">
-                        <div class="ray">
-                            <span class="no">10</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Mobil uygulama</dd>
-                                <dt>Kapsam</dt>
-                                <dd>Ekip projesi</dd>
-                                <dt>Roller</dt>
-                                <dd>User, Admin, Super Admin</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>Flutter, Node.js, MSSQL</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>Akıllı Kampüs: Olay Bildirim Sistemi</h3>
-                            <p class="kayit-ozet">
-                                Üniversite kampüsünde meydana gelen acil sağlık durumları, güvenlik ihlalleri ve
-                                çevresel problemlerin mobil uygulama üzerinden raporlanmasını sağlar. Sözlü bildirim
-                                yerine konum tabanlı ve görsel destekli bir altyapı sunar; kullanıcılar olayları
-                                kampüs haritası üzerinde görüntüler ve bildirim durumunu takip eder.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">3</span>
-                                    <span class="ad">Kullanıcı rolü</span>
-                                </div>
-                                <div>
-                                    <span class="deger">8</span>
-                                    <span class="ad">Belgelenen ekran</span>
-                                </div>
-                                <div>
-                                    <span class="deger">4</span>
-                                    <span class="ad">Servis katmanı</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-10">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-10">
-                                <p>
-                                    Sistem mimarisi üç rol üzerine kurulu. Kullanıcı yeni bildirim oluşturur ve
-                                    haritada olayları görür. Admin, kendi üniversitesine ait bildirimleri yönetir ve
-                                    acil uyarı gönderir. Super Admin, tüm üniversiteler genelinde kullanıcı ve
-                                    bildirim yönetimini yürütür.
-                                </p>
-                                <p>
-                                    Uygulama çoklu platform desteği için Flutter ile geliştirildi. Sunucu tarafında
-                                    Node.js ile asenkron çalışan bir API mimarisi kuruldu, kullanıcı ve bildirim
-                                    verileri MSSQL üzerinde saklanıyor, bildirimlere eklenen görseller Firebase
-                                    Storage üzerinde tutuluyor.
-                                </p>
-                                <p>
-                                    Bu projede mobil uygulamanın kullanıcı arayüzünü geliştirdim, MSSQL veritabanı
-                                    yapısını kurdum ve Node.js API servislerini mobil uygulamaya entegre ettim.
-                                </p>
-
-                                <div class="plakalar">
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_1.jpeg" alt="Akıllı Kampüs kullanıcı ana sayfası"
-                                                data-buyut data-alt="Akıllı Kampüs: kullanıcı ana sayfası"
-                                                loading="lazy">
-                                            <figcaption>Kullanıcı ana sayfası</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_4.jpeg" alt="Akıllı Kampüs kampüs haritası"
-                                                data-buyut data-alt="Akıllı Kampüs: kampüs haritası" loading="lazy">
-                                            <figcaption>Kampüs haritası</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_3.jpeg" alt="Akıllı Kampüs bildirim oluşturma"
-                                                data-buyut data-alt="Akıllı Kampüs: yeni bildirim oluşturma"
-                                                loading="lazy">
-                                            <figcaption>Bildirim oluşturma</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_2.jpeg" alt="Akıllı Kampüs bildirim listesi"
-                                                data-buyut data-alt="Akıllı Kampüs: üniversitedeki tüm bildirimler"
-                                                loading="lazy">
-                                            <figcaption>Bildirim listesi</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_5.jpeg" alt="Akıllı Kampüs filtreleme menüsü"
-                                                data-buyut data-alt="Akıllı Kampüs: bildirim türüne göre filtreleme"
-                                                loading="lazy">
-                                            <figcaption>Filtreleme menüsü</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_6.jpeg" alt="Akıllı Kampüs ayarlar sayfası"
-                                                data-buyut data-alt="Akıllı Kampüs: kullanıcı ayarları" loading="lazy">
-                                            <figcaption>Kullanıcı ayarları</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_7.jpeg" alt="Akıllı Kampüs admin ana sayfası"
-                                                data-buyut data-alt="Akıllı Kampüs: üniversite admini ana sayfası"
-                                                loading="lazy">
-                                            <figcaption>Admin ana sayfası</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/akillikampus_8.jpeg" alt="Akıllı Kampüs acil durum bildirimi"
-                                                data-buyut data-alt="Akıllı Kampüs: super admin acil durum bildirimi"
-                                                loading="lazy">
-                                            <figcaption>Acil durum bildirimi</figcaption>
-                                        </figure>
-                                    </div>
-                                </div>
-
-                                <p class="etiketler">Flutter / Node.js / MSSQL / Firebase Storage</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://github.com/Yukseltt/Akilli_Kampus_Mobil_Uygulamasi"
-                                        target="_blank" rel="noopener">GitHub: Akilli_Kampus_Mobil_Uygulamasi</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Kayıt 11 -->
-                    <article class="kayit belirir">
-                        <img class="kapak" src="images/dyt-1.jpg" alt="Diyetisyen blog ana sayfası" data-buyut data-alt="Diyetisyen blog ana sayfası" loading="lazy">
-                        <div class="ray">
-                            <span class="no">11</span>
-                            <dl>
-                                <dt>Tür</dt>
-                                <dd>Web platformu</dd>
-                                <dt>Durum</dt>
-                                <dd>Canlıda</dd>
-                                <dt>Adres</dt>
-                                <dd>dytlalenurkacar.com</dd>
-                                <dt>Teknoloji</dt>
-                                <dd>Next.js, TypeScript</dd>
-                            </dl>
-                        </div>
-
-                        <div>
-                            <h3>Diyetisyen Blog Platformu</h3>
-                            <p class="kayit-ozet">
-                                Next.js ve TypeScript ile geliştirdiğim, SEO uyumlu bir blog platformu. İçerik
-                                yönetimi için Payload CMS entegre edildi; özelleştirilmiş admin paneli üzerinden
-                                kategori, yazı, medya ve kullanıcı yönetimi yapılıyor.
-                            </p>
-
-                            <div class="olcum">
-                                <div>
-                                    <span class="deger">4</span>
-                                    <span class="ad">Yönetilen koleksiyon</span>
-                                </div>
-                                <div>
-                                    <span class="deger">GraphQL</span>
-                                    <span class="ad">Veri erişimi</span>
-                                </div>
-                                <div>
-                                    <span class="deger">Canlıda</span>
-                                    <span class="ad">Yayın durumu</span>
-                                </div>
-                            </div>
-
-                            <button class="kayit-ac" type="button" aria-expanded="false"
-                                aria-controls="detay-11">Detayı görüntüle</button>
-
-                            <div class="kayit-detay" id="detay-11">
-                                <p>
-                                    Veri saklama katmanında MongoDB kullandım, böylece esnek ve ölçeklenebilir bir
-                                    veri yapısı elde ettim. Görsel ve medya dosyalarının yönetimi için Cloudinary
-                                    entegrasyonu kurdum; dosya yükleme, optimizasyon ve hızlı erişim bu katman
-                                    üzerinden çalışıyor.
-                                </p>
-                                <p>
-                                    GraphQL API desteğiyle esnek veri erişimi sundum. Ön yüzde dinamik sayfa
-                                    yönlendirmeleri, hızlı arama ve sayfalama gibi özellikler yer alıyor. Kodun
-                                    sürdürülebilirliği için component tabanlı mimari ve kapsamlı testler kullandım.
-                                </p>
-
-                                <div class="plakalar">
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-1.jpg" alt="Diyetisyen blog ana sayfası" data-buyut
-                                                data-alt="Diyetisyen blog: ana sayfa" loading="lazy">
-                                            <figcaption>Ana sayfa</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-2.jpg" alt="Blog yazısı detay sayfası" data-buyut
-                                                data-alt="Diyetisyen blog: yazı detay sayfası 1" loading="lazy">
-                                            <figcaption>Yazı detayı</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-3.jpg" alt="Blog yazısı detay sayfası" data-buyut
-                                                data-alt="Diyetisyen blog: yazı detay sayfası 2" loading="lazy">
-                                            <figcaption>Yazı detayı</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-4.jpg" alt="Kategoriler sayfası" data-buyut
-                                                data-alt="Diyetisyen blog: kategoriler sayfası" loading="lazy">
-                                            <figcaption>Kategoriler</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-5.jpg" alt="Blog arama sayfası" data-buyut
-                                                data-alt="Diyetisyen blog: arama sayfası" loading="lazy">
-                                            <figcaption>Arama</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-6.jpg" alt="Payload CMS admin paneli" data-buyut
-                                                data-alt="Diyetisyen blog: admin paneli 1" loading="lazy">
-                                            <figcaption>Admin paneli</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-7.jpg" alt="Payload CMS admin paneli" data-buyut
-                                                data-alt="Diyetisyen blog: admin paneli 2" loading="lazy">
-                                            <figcaption>Admin paneli</figcaption>
-                                        </figure>
-                                    </div>
-                                    <div class="plaka">
-                                        <figure>
-                                            <img src="images/dyt-8.jpg" alt="Payload CMS admin paneli" data-buyut
-                                                data-alt="Diyetisyen blog: admin paneli 3" loading="lazy">
-                                            <figcaption>Admin paneli</figcaption>
-                                        </figure>
-                                    </div>
-                                </div>
-
-                                <p class="etiketler">Next.js / TypeScript / Payload CMS / MongoDB / Cloudinary /
-                                    GraphQL</p>
-
-                                <div class="baglantilar">
-                                    <a href="https://www.dytlalenurkacar.com/" target="_blank"
-                                        rel="noopener">dytlalenurkacar.com</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- 03 YARIŞMALAR -->
-        <section id="kayitdisi" class="bolum bolum-koyu" data-sonraki="04">
-            <div class="sayfa">
-                <div class="bolum-basi">
-                    <div class="bolum-no">03 / Yarışmalar ve Takımlar</div>
-                    <h2>Takımlar, yarışmalar ve programlar</h2>
-                </div>
-
-                <div class="olaylar">
-                    <article class="olay belirir">
-                        <div class="olay-tarih">2025 – 2026</div>
-                        <div>
-                            <h3>TEKNOFEST Savaşan İHA Yarışması</h3>
-                            <p class="olay-yer">ATA AIT Simurg takımı</p>
-                            <p>Finalist. Final uçuşlarında görev aldım; ArduPilot ve PX4 altyapısıyla otonom uçuş ve görev algoritmaları geliştiren ekipte çalıştım, yer kontrol arayüzünü Python ve PyQt5 ile kodladım.</p>
-                        </div>
-                    </article>
-                    <article class="olay belirir">
-                        <div class="olay-tarih">2025 – 2026</div>
-                        <div>
-                            <h3>SAYZEK ATP</h3>
-                            <p class="olay-yer">Savunma Sanayii Başkanlığı</p>
-                            <p>Yapay Zekâ Yetenek Kümelenmesi programında 70 kişilik ekip bünyesinde Ar-Ge öğrencisi olarak uç cihazlarda çalışan nesne tespit modelleri üzerine çalıştım.</p>
-                        </div>
-                    </article>
-                    <article class="olay belirir">
-                        <div class="olay-tarih">2026</div>
-                        <div>
-                            <h3>Turkcell CodeNight 2026</h3>
-                            <p class="olay-yer">TelcoGuard</p>
-                            <p>Baz istasyonu telemetrisinde gerçek zamanlı anomali tespiti ve şebeke operasyon merkezi izleme platformu geliştiren ekipte yer aldım.</p>
-                        </div>
-                    </article>
-                    <article class="olay belirir">
-                        <div class="olay-tarih">2025</div>
-                        <div>
-                            <h3>Mühendislik Buluşması 2025</h3>
-                            <p class="olay-yer">Yüksek Teknoloji Topluluğu</p>
-                            <p>Yönetim kurulu üyesi olarak 200'ün üzerinde katılımcının yer aldığı etkinliğin organizasyonunu yürüttüm.</p>
-                        </div>
-                    </article>
-                    <article class="olay belirir">
-                        <div class="olay-tarih">2024</div>
-                        <div>
-                            <h3>Uluslararası TAGRA 2024 Konferansı</h3>
-                            <p class="olay-yer">Yüksek Teknoloji Topluluğu</p>
-                            <p>Konferansın organizasyon ekibinde görev aldım.</p>
-                        </div>
-                    </article>
-                    <article class="olay belirir">
-                        <div class="olay-tarih">2023 – 2025</div>
-                        <div>
-                            <h3>TEKNOFEST</h3>
-                            <p class="olay-yer">Atec takımı</p>
-                            <p>Yüksek Teknoloji Topluluğu bünyesindeki Atec takımıyla TEKNOFEST finalistliği elde ettik.</p>
-                        </div>
-                    </article>
-                </div>
-
-                <!-- ============================================================
-                     SERTİFİKALAR
-                     Her sertifika için aşağıdaki bloğu kopyalayıp doldurun.
-                     Görseli images/ klasörüne koyup src yolunu güncelleyin.
-                     Doğrulama bağlantısı yoksa <a> satırını silin.
-
-                <article class="sertifika belirir">
-                    <figure>
-                        <img src="images/sertifika_ORNEK.jpg" alt="SERTİFİKA ADI belgesi"
-                            data-buyut data-alt="SERTİFİKA ADI" loading="lazy">
-                    </figure>
-                    <div>
-                        <h3>SERTİFİKA ADI</h3>
-                        <p class="sertifika-veren">VEREN KURUM — TARİH</p>
-                        <a href="DOĞRULAMA_BAĞLANTISI" target="_blank" rel="noopener">Doğrula</a>
-                    </div>
-                </article>
-
-                     ============================================================ -->
-            </div>
-        </section>
-
-        <!-- 04 İLETİŞİM -->
-        <section id="iletisim" class="bolum bolum-koyu">
-            <div class="sayfa">
-                <div class="bolum-basi">
-                    <div class="bolum-no">04 / İletişim</div>
-                    <h2>Yazışma ve bağlantılar</h2>
-                </div>
-
-                <div class="iletisim-liste">
-                    <div>
-                        <span>E-posta</span>
-                        <p><a href="mailto:erhanyukselturgut@gmail.com">erhanyukselturgut@gmail.com</a></p>
-                    </div>
-                    <div>
-                        <span>LinkedIn</span>
-                        <p><a href="https://www.linkedin.com/in/erhan-y%C3%BCksel-turgut-b098172b8/" target="_blank"
-                                rel="noopener">erhan-yüksel-turgut</a></p>
-                    </div>
-                    <div>
-                        <span>GitHub</span>
-                        <p><a href="https://github.com/Yukseltt" target="_blank" rel="noopener">github.com/Yukseltt</a>
-                        </p>
-                    </div>
-                    <div>
-                        <span>Özgeçmiş</span>
-                        <p><a href="CV_ErhanYukselTurgut.pdf" download>CV_ErhanYukselTurgut.pdf</a></p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="sayfa">
-            <div>&copy; 2026 Erhan Yüksel Turgut</div>
-            <nav aria-label="Yasal">
-                <a href="kullanim-kosullari.html">Kullanım Koşulları</a>
-                <a href="gizlilik.html">Gizlilik</a>
-            </nav>
-        </div>
-    </footer>
-
-
-
-    <!-- Görsel büyütme katmanı -->
-    <div class="buyutec" id="buyutec" role="dialog" aria-modal="true" aria-label="Görsel görüntüleyici">
-        <button type="button" class="buyutec-kapat" id="buyutec-kapat">Kapat</button>
-        <img id="buyutec-gorsel" alt="">
-        <p class="buyutec-alt" id="buyutec-alt"></p>
-        <div class="buyutec-gezinme" id="buyutec-gezinme">
-            <button type="button" id="buyutec-onceki">Önceki</button>
-            <button type="button" id="buyutec-sonraki">Sonraki</button>
-        </div>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a class="marka" href="#hakkimda">
+        <span class="marka-isaret">EYT</span>
+        <span class="marka-ad">Erhan Yüksel Turgut</span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Ana menü">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#neler-yapiyorum">Neler Yapıyorum</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#yarismalar">Yarışmalar</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <div class="ust-sag">
+        <a class="dugme dugme-ana dugme-kucuk" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">description</span>CV.pdf</a>
+        <button class="menu-dugme" id="menu-dugme" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><span class="ikon" aria-hidden="true">menu</span></button>
+      </div>
     </div>
+  </header>
 
-    <script>
-        // --- Okuma ilerlemesi (üst banttaki şerit) ---
-        var ilerleme = document.getElementById('ilerleme');
-        var ilerlemeBekliyor = false;
+  <main id="icerik">
 
-        function ilerlemeGuncelle() {
-            var kaydirilabilir = document.documentElement.scrollHeight - window.innerHeight;
-            var oran = kaydirilabilir > 0 ? window.scrollY / kaydirilabilir : 0;
-            ilerleme.style.width = Math.min(Math.max(oran, 0), 1) * 100 + '%';
-            ilerlemeBekliyor = false;
-        }
+    <section id="hakkimda" class="bolum">
+      <div class="kap hero">
+        <div class="hero-metin">
+          <span class="hap">Atatürk Üniversitesi · Bilgisayar Mühendisliği</span>
+          <h1>Erhan Yüksel Turgut</h1>
+          <p class="unvan">Bilgisayar Mühendisi</p>
+          <p class="hero-ozet">Yayında olan mobil uygulamalar, derin öğrenme ve görüntü işleme çalışmaları geliştirdim. Aşağıda her birinin ne yaptığını ve ölçülen sonuçlarını bulabilirsin.</p>
+          <div class="hero-dugmeler">
+            <a class="dugme dugme-ana" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">download</span>CV indir</a>
+            <a class="dugme dugme-cerceve" href="#projeler">11 projeyi incele</a>
+          </div>
+          <dl class="kunye">
+            <div><dt>İlgi alanları</dt><dd>Makine öğrenmesi, görüntü işleme, mobil uygulama, web</dd></div>
+            <div><dt>Yayında</dt><dd>Mediko: App Store ve Google Play / dytlalenurkacar.com</dd></div>
+          </dl>
+        </div>
+        <div class="kart portre-kart">
+          <img src="images/my_photo.jpeg" alt="Erhan Yüksel Turgut" class="portre" data-buyut data-alt="Erhan Yüksel Turgut">
+        </div>
+      </div>
+    </section>
 
-        window.addEventListener('scroll', function () {
-            if (!ilerlemeBekliyor) {
-                ilerlemeBekliyor = true;
-                window.requestAnimationFrame(ilerlemeGuncelle);
-            }
-        }, { passive: true });
+    <section id="neler-yapiyorum" class="bolum bant">
+      <div class="kap yigin">
+        <div class="bolum-bas">
+          <h2>Neler Yapıyorum</h2>
+          <p>Teorik bilgiyi çalışan bir sisteme dönüştürmek.</p>
+        </div>
+        <div class="izgara izgara-3">
+          <article class="kart alan">
+            <span class="ikon alan-ikon" aria-hidden="true">visibility</span>
+            <h3>Makine Öğrenmesi ve Görüntü İşleme</h3>
+            <p>Makine öğrenmesi ve görüntü işleme üzerine çalışıyorum. MR görüntüsü sınıflandırma çalışmasında yaklaşık 9.500 görüntüyle transfer öğrenme tabanlı hibrit bir mimariyi, sıfırdan tasarladığım EYTV10 modeliyle karşılaştırdım. DeskFinder projesinde YOLO tabanlı nesne tespitini kütüphane masalarının doluluk durumuna bağladım.</p>
+          </article>
+          <article class="kart alan">
+            <span class="ikon alan-ikon" aria-hidden="true">smartphone</span>
+            <h3>Mobil Uygulama Geliştirme</h3>
+            <p>İlgilendiğim diğer alan mobil uygulama geliştirme. ATAUNI OBS mobil uygulamasının bir klonunu, Mediko: Yemek &amp; Bakiye uygulamasını ve üç rollü Akıllı Kampüs bildirim sistemini geliştirdim. Mediko, öğrencilerin günlük yemek menüsünü ve kart bakiyesini sorgulamasını sağlıyor; App Store ve Google Play üzerinde ücretsiz olarak yayında.</p>
+          </article>
+          <article class="kart alan">
+            <span class="ikon alan-ikon" aria-hidden="true">terminal</span>
+            <h3>Web</h3>
+            <p>Web tarafında Next.js ve TypeScript ile Payload CMS üzerine kurulu bir diyetisyen blog platformu geliştirdim. Platform dytlalenurkacar.com adresinde canlıda çalışıyor.</p>
+          </article>
+        </div>
+        <div class="kart teknoloji">
+          <h3>Kullandığım Teknolojiler</h3>
+          <div class="izgara izgara-4">
+            <div class="tek-grup"><span class="etiket">Diller</span><div class="cipler"><span class="cip">Python</span><span class="cip">Dart</span><span class="cip">TypeScript</span><span class="cip">SQL</span></div></div>
+            <div class="tek-grup"><span class="etiket">Kütüphaneler</span><div class="cipler"><span class="cip">TensorFlow</span><span class="cip">OpenCV</span><span class="cip">Albumentations</span><span class="cip">Ultralytics</span></div></div>
+            <div class="tek-grup"><span class="etiket">Platformlar</span><div class="cipler"><span class="cip">Flutter</span><span class="cip">iOS</span><span class="cip">Android</span><span class="cip">Node.js</span><span class="cip">Next.js</span></div></div>
+            <div class="tek-grup"><span class="etiket">Veri</span><div class="cipler"><span class="cip">MSSQL</span><span class="cip">MongoDB</span><span class="cip">Firebase Storage</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        ilerlemeGuncelle();
+    <section id="projeler" class="bolum">
+      <div class="kap yigin">
+        <div class="proje-bas">
+          <div class="bolum-bas">
+            <h2>Projeler <span class="sayac">11</span></h2>
+            <p>Her projede ne yaptığımı ve ölçtüğüm sonuçları görebilirsin; görseller detayda.</p>
+          </div>
+          <div class="filtreler" role="group" aria-label="Proje filtreleri">
+            <button type="button" class="filtre secili" data-filtre="hepsi" aria-pressed="true">Tümü (11)</button>
+            <button type="button" class="filtre" data-filtre="ai" aria-pressed="false">Yapay Zeka ve Görüntü (7)</button>
+            <button type="button" class="filtre" data-filtre="app" aria-pressed="false">Mobil ve Web (4)</button>
+          </div>
+        </div>
+        <div class="izgara izgara-2 projeler">
+          <article class="kart proje" data-kategori="ai">
+            <div class="proje-ust">
+              <span class="hap">Medikal görüntü analizi</span>
+              <span class="hap hap-notr">Staj çalışması</span>
+            </div>
+            <h3>Medikal Görüntüde Tespit, Segmentasyon ve Gerçek Zamanlı Çıkarım</h3>
+            <p class="kapsam">Kapsam: Mamografi, ultrason, MR</p>
+            <p class="ozet">PeraSoft stajında mamografi, meme ultrasonu ve beyin MR verilerinde tespit, segmentasyon ve sınıflandırma modelleri geliştirdim. Beş alt proje, her biri kendi sonuç raporuyla.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">0.76</span><span class="metrik-ad">RF-DETR mAP@50</span></div>
+                <div class="metrik"><span class="metrik-deger">90.7</span><span class="metrik-ad">FPS, SegFormer-B0</span></div>
+                <div class="metrik"><span class="metrik-deger">385→138 ms</span><span class="metrik-ad">Vaka başına süre</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">PyTorch</span>
+                <span class="cip">RF-DETR</span>
+                <span class="cip">SegFormer</span>
+                <span class="cip">U-Net</span>
+                <span class="cip">ONNX</span>
+                <span class="cip">TensorRT</span>
+                <span class="cip">Albumentations</span>
+            </div>
+            <div class="proje-detay" id="detay-01" hidden>
+                <p>Kitle lezyonu tespitinde RF-DETR, YOLO11 ve YOLO26'yı aynı veri bölünmesiyle karşılaştırdım; RF-DETR mAP@50 0.7551 ve 0.815 duyarlılıkla öne çıktı. Meme yoğunluğu segmentasyonunda altı modeli sabit protokolle eğittim, en iyi sonucu U-Net + ResNet34 verdi (Dice 0.8059).</p>
+                <p>Ultrason segmentasyonunda üç mimariyi üçer tohumla, toplam dokuz koşuda ölçtüm. SegFormer-B0 90.7 FPS ile gerçek zamanlı hattı taşıyor ve YOLOv11n-Seg'e üstünlüğü istatistiksel olarak anlamlı çıktı (+0.035 Dice, p = 0.003).</p>
+                <p>MR inme segmentasyonunda önce zamanın nereye gittiğini ölçtüm. Sürenin dörtte üçü ön işlemeye gidiyordu; yeniden örnekleme ve beyin maskesini GPU'ya taşıyınca vaka başına süre 385 ms'den 138 ms'ye indi. ONNX ve TensorRT izole ölçümde hızlı görünmelerine rağmen gerçek hatta kazanç vermediği için yığından çıkardım.</p>
+                <div class="plakalar">
+                  <figure class="plaka"><img src="images/perasoft_kalite_hiz.png" alt="Ultrason segmentasyonunda üç mimarinin kalite ve hız karşılaştırması" data-buyut data-alt="Ultrason segmentasyonunda üç mimarinin kalite ve hız karşılaştırması" loading="lazy"><figcaption>Kalite–hız karşılaştırması</figcaption></figure>
+                  <figure class="plaka"><img src="images/perasoft_gecikme.png" alt="İnme segmentasyonunda gecikme optimizasyonu basamakları" data-buyut data-alt="İnme segmentasyonunda gecikme optimizasyonu basamakları" loading="lazy"><figcaption>Gecikme merdiveni</figcaption></figure>
+                </div>
+                <p class="ipucu"><span class="ikon" aria-hidden="true">zoom_in</span>Görseli büyütmek için tıklayın</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/mamografi" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>Depo ve sonuç raporları</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-01"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-        // --- Kayıtların görüş alanına girince yerine oturması ---
-        var belirenler = document.querySelectorAll('.belirir');
+          <article class="kart proje" data-kategori="ai">
+            <div class="proje-ust">
+              <span class="hap">RAG / bilgi erişimi</span>
+              <span class="hap hap-notr">Bitirme projesi</span>
+            </div>
+            <h3>Local Deep Research: Yerel Ağda Çalışan Araştırma Motoru</h3>
+            <p class="kapsam">Kapsam: 3 kişilik ekip</p>
+            <p class="ozet">Kurumsal veri gizliliğini koruyan, tamamen yerel ağda çalışan RAG tabanlı araştırma motoru. Ekipte veri üretimi ve embedding modeli tarafını üstlendim.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">7.194</span><span class="metrik-ad">Sentetik QA çifti</span></div>
+                <div class="metrik"><span class="metrik-deger">%64 → %75</span><span class="metrik-ad">Recall@1</span></div>
+                <div class="metrik"><span class="metrik-deger">2.4×</span><span class="metrik-ad">Pozitif-negatif ayrışma</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">PyTorch</span>
+                <span class="cip">Sentence-Transformers</span>
+                <span class="cip">BGE-M3</span>
+                <span class="cip">Ollama</span>
+                <span class="cip">SQuAD</span>
+                <span class="cip">FP16</span>
+            </div>
+            <div class="proje-detay" id="detay-02" hidden>
+                <p>329 akademik dokümandan Ollama üzerinde çalışan Ministral-3:8b ile SQuAD v2.0 formatında 7.194 soru-cevap çiftlik sentetik veri seti ürettim. Cevapların bağlamdan birebir alıntı olmasını zorlayan prompt tasarımı ve doğrulama akışı kurdum.</p>
+                <p>BGE-M3 embedding modelini MultipleNegativesRankingLoss ile fine-tune ederek Recall@1'i 0.6406'dan 0.7482'ye çıkardım; pozitif ve negatif eşleşmelerin kosinüs benzerlik farkını 0.149'dan 0.362'ye, yani 2.4 katına genişlettim.</p>
+                <p>Sınırlı GPU belleğinde gradient checkpointing, gradient accumulation (4×8) ve FP16 ile effective batch size 32'yi koruyarak eğitimi tamamladım. Aynı veri setiyle bge-large-en-v1.5 modelini hard negative mining ile eğitip iki modeli karşılaştırdım.</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/Local_deep_research" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>Depo</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-02"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-        if ('IntersectionObserver' in window) {
-            var gozlemci = new IntersectionObserver(function (girisler) {
-                girisler.forEach(function (giris) {
-                    if (giris.isIntersecting) {
-                        giris.target.classList.add('gorunur');
-                        gozlemci.unobserve(giris.target);
-                    }
-                });
-            }, { rootMargin: '0px 0px -12% 0px' });
+          <article class="kart proje" data-kategori="ai">
+            <div class="proje-ust">
+              <span class="hap">Uç cihaz nesne tespiti</span>
+              <span class="hap hap-notr">Ar-Ge programı</span>
+            </div>
+            <h3>Uç Cihazlar İçin Optimize Nesne Tespit Modelleri</h3>
+            <p class="kapsam">Kapsam: SAYZEK ATP</p>
+            <p class="ozet">Savunma Sanayii Başkanlığı SAYZEK ATP programında, havadan çekilmiş termal ve RGB görüntülerde insan ve araç tespiti yapan modellerin eğitimi, sıkıştırılması ve uç cihaz ölçümü.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">0.81</span><span class="metrik-ad">mAP@50</span></div>
+                <div class="metrik"><span class="metrik-deger">~40</span><span class="metrik-ad">FPS, Jetson Orin</span></div>
+                <div class="metrik"><span class="metrik-deger">5</span><span class="metrik-ad">Budanmış mimari</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">PyTorch</span>
+                <span class="cip">YOLO</span>
+                <span class="cip">RT-DETR</span>
+                <span class="cip">Faster R-CNN</span>
+                <span class="cip">ONNX</span>
+                <span class="cip">TensorRT</span>
+                <span class="cip">Jetson Orin</span>
+            </div>
+            <div class="proje-detay" id="detay-03" hidden>
+                <p>İki dedektör mimarisini (DETR-ResNet50 ve Faster R-CNN) aynı veri setinde eğitip karşılaştırdım; Faster R-CNN ile mAP@[.50:.95] 0.53 ve AP50 0.91 elde ederek DETR'in üzerine çıktım. Nesne boyutuna göre başarım kırılımı çıkararak model seçimini küçük nesne performansı üzerinden gerekçelendirdim.</p>
+                <p>Sınıf dengesizliğine karşı Focal Loss ve Class-Balanced Loss uygulamalarını yazıp taban modelle karşılaştırdım. Class-Balanced Loss duyarlılığı 0.84'e çıkarıyor, ancak mAP@50'de taban modeli geçmiyor.</p>
+                <p>Eğitilen modelleri uç cihaza taşımak için ONNX dönüşüm ve TensorRT motor üretim hattını kurdum: YOLO için FP16 ve INT8 kalibrasyonlu motor üretimi, Faster R-CNN ve RT-DETR için ONNX Runtime TensorRT sağlayıcısı ve motor önbellekleme.</p>
+                <div class="plakalar">
+                  <figure class="plaka"><img src="images/sayzek_tespit_1.jpg" alt="Havadan termal görüntüde insan tespiti çıktısı" data-buyut data-alt="Havadan termal görüntüde insan tespiti çıktısı" loading="lazy"><figcaption>Termal tespit çıktısı</figcaption></figure>
+                  <figure class="plaka"><img src="images/sayzek_tespit_2.jpg" alt="RGB-termal veri setinde tespit çıktısı" data-buyut data-alt="RGB-termal veri setinde tespit çıktısı" loading="lazy"><figcaption>RGB-T tespit çıktısı</figcaption></figure>
+                </div>
+                <p class="ipucu"><span class="ikon" aria-hidden="true">zoom_in</span>Görseli büyütmek için tıklayın</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/CNN-models-optimized-to-run-on-edge-devices" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>Depo</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-03"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-            belirenler.forEach(function (oge) { gozlemci.observe(oge); });
-        } else {
-            belirenler.forEach(function (oge) { oge.classList.add('gorunur'); });
-        }
+          <article class="kart proje" data-kategori="ai">
+            <div class="proje-ust">
+              <span class="hap">Derin öğrenme</span>
+            </div>
+            <h3>MR Görüntülerinden Beyin Tümörü Analizi</h3>
+            <p class="kapsam">Veri: ~9.500 MR görüntüsü · Sınıf: tumor / no tumor</p>
+            <p class="ozet">Sıfırdan tasarladığım EytNet ailesini hazır omurgalar ve hibrit mimarilerle aynı veri setinde karşılaştırdım. On iki model eğitildi; en iyi sonucu EytNet_V1 verdi.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">0.9950</span><span class="metrik-ad">F1-Score</span></div>
+                <div class="metrik"><span class="metrik-deger">12</span><span class="metrik-ad">Karşılaştırılan model</span></div>
+                <div class="metrik"><span class="metrik-deger">0.9994</span><span class="metrik-ad">AUC</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">PyTorch</span>
+                <span class="cip">Albumentations</span>
+                <span class="cip">EytNet</span>
+                <span class="cip">SE Block</span>
+                <span class="cip">MixUp</span>
+                <span class="cip">SWA</span>
+            </div>
+            <div class="proje-detay" id="detay-04" hidden>
+                <p>Sıfırdan tasarladığım EytNet ailesini (V1, V1_High, V1_Opt, V2, V2_Opt) hazır omurgalar ve hibrit mimarilerle aynı veri setinde karşılaştırdım. Toplam on iki model eğitildi; en iyi sonucu EytNet_V1 verdi: F1 0.9950, AUC 0.9994. Bu sonuç, ImageNet ön eğitimli ResNet50 (0.9416) ve DenseNet121'in (0.9497) belirgin biçimde üzerinde.</p>
+                <p>V1'in üzerine Depthwise Separable Conv, SE Block, MixUp, SWA ve etiket yumuşatmayı birlikte ekleyen EytNet_V1_Opt varyantı daha iyi genellemedi; F1 0.9464'e düştü. Küçük veri setinde bu tekniklerin toplamı kapasiteyi fazla kısıtlayıp underfitting yarattı.</p>
+                <p>Değerlendirmede doğruluk, kesinlik, duyarlılık, özgüllük, F1, Cohen's Kappa ve AUC birlikte raporlandı; tüm modeller aynı veri bölünmesi ve aynı protokolle ölçüldü. Çalışmanın TensorFlow ile yürüttüğüm ilk sürümü de depoda duruyor.</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/mr_analyze" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>GitHub: mr_analyze</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-04"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-        // --- Kayıt açma / kapama (yerinde genişleme) ---
-        document.querySelectorAll('.kayit-ac').forEach(function (buton) {
-            buton.addEventListener('click', function () {
-                var detay = document.getElementById(buton.getAttribute('aria-controls'));
-                var acik = detay.classList.toggle('acik');
-                buton.setAttribute('aria-expanded', acik ? 'true' : 'false');
-                buton.textContent = acik ? 'Detayı gizle' : 'Detayı görüntüle';
-                var kart = buton.closest('.kayit');
-                if (kart) { kart.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
-            });
-        });
+          <article class="kart proje" data-kategori="ai">
+            <div class="proje-ust">
+              <span class="hap">Veri etiketleme aracı</span>
+              <span class="hap hap-notr">Açık kaynak</span>
+            </div>
+            <h3>AutoLabel: Metin Komutuyla Veri Seti Üretimi</h3>
+            <p class="kapsam">Kapsam: Metin komutuyla etiketleme</p>
+            <p class="ozet">Etiketlenmemiş bir görüntü klasöründen, yalnızca sınıf adlarını yazarak eğitime hazır nesne tespiti veri seti üretir. Elle kutu çizme adımını ortadan kaldırır.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">2</span><span class="metrik-ad">Model zinciri</span></div>
+                <div class="metrik"><span class="metrik-deger">5</span><span class="metrik-ad">Çıktı formatı</span></div>
+                <div class="metrik"><span class="metrik-deger">0</span><span class="metrik-ad">Etiketli veri gereksinimi</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">Grounding DINO</span>
+                <span class="cip">SAM2.1</span>
+                <span class="cip">Supervision</span>
+                <span class="cip">YOLO</span>
+                <span class="cip">COCO</span>
+            </div>
+            <div class="proje-detay" id="detay-05" hidden>
+                <p>Grounding DINO yazılan sınıf adlarını görüntüde arayıp kutuları çıkarır, SAM2.1 her kutuyu piksel maskesine çevirir, Supervision ile sonuç YOLOv8, COCO, Pascal VOC, CSV veya TFRecord formatına yazılır. Önceden eğitilmiş bir dedektöre veya etiketli veriye ihtiyaç duymaz.</p>
+                <p>Tüm klasör işlenmeden önce küçük bir örneklemde eşik ayarı yapılır; etiketleme sonrası görsel doğrulama ve sınıf dağılımı raporu üretilir.</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/Auto_Labeler" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>Depo</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-05"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-        // --- Görsel büyütme ---
-        var buyutec = document.getElementById('buyutec');
-        var buyutecGorsel = document.getElementById('buyutec-gorsel');
-        var buyutecAlt = document.getElementById('buyutec-alt');
-        var buyutecGezinme = document.getElementById('buyutec-gezinme');
-        var seri = [];
-        var sira = 0;
+          <article class="kart proje" data-kategori="ai">
+            <div class="proje-ust">
+              <span class="hap">Doğal dil işleme</span>
+              <span class="hap hap-notr">Açık kaynak</span>
+            </div>
+            <h3>Text Humanizer: Yerel Çalışan Metin İnsanlaştırıcı</h3>
+            <p class="kapsam">Kapsam: Türkçe ve İngilizce</p>
+            <p class="ozet">Yapay zekâ üretimi metinleri yeniden yazan, yerel çalışan araç. Kural tabanlı kipler internet bağlantısı gerektirmez.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">118</span><span class="metrik-ad">Geçen test</span></div>
+                <div class="metrik"><span class="metrik-deger">2</span><span class="metrik-ad">Desteklenen dil</span></div>
+                <div class="metrik"><span class="metrik-deger">0</span><span class="metrik-ad">Dış servis çağrısı</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">Python</span>
+                <span class="cip">Ollama</span>
+                <span class="cip">NLP</span>
+                <span class="cip">CLI</span>
+            </div>
+            <div class="proje-detay" id="detay-06" hidden>
+                <p>LLM çıkarımı için Ollama kullanır; kural tabanlı modlarda hiçbir ağ bağlantısı gerekmez. Türkçe ve İngilizce metinlerde yapay zekâ kalıplarını tespit edip yeniden yazar.</p>
+                <p>Proje MIT lisansıyla yayımlanmıştır ve 118 testlik bir test takımıyla birlikte gelir.</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/text_humanize" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>Depo</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-06"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-        function goster() {
-            var kayit = seri[sira];
-            buyutecGorsel.src = kayit.src;
-            buyutecGorsel.alt = kayit.alt;
-            buyutecAlt.textContent = seri.length > 1
-                ? kayit.alt + ' (' + (sira + 1) + ' / ' + seri.length + ')'
-                : kayit.alt;
-            buyutecGezinme.style.display = seri.length > 1 ? 'flex' : 'none';
-        }
+          <article class="kart proje" data-kategori="app">
+            <div class="proje-ust">
+              <span class="hap">Optimizasyon</span>
+              <span class="hap hap-notr">Kişisel proje</span>
+            </div>
+            <h3>FC26 Squad Optimizer</h3>
+            <p class="kapsam">Kapsam: Web uygulaması</p>
+            <p class="ozet">Bütçe ve formasyon kısıtları altında en iyi futbol kadrosunu kuran interaktif uygulama. Makine öğrenmesi, sinir ağları ve genetik algoritmayı birlikte kullanır.</p>
+            <div class="metrikler metrik-iki">
+                <div class="metrik"><span class="metrik-deger">3</span><span class="metrik-ad">Birleştirilen yöntem</span></div>
+                <div class="metrik"><span class="metrik-deger">2</span><span class="metrik-ad">Kısıt türü</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">Python</span>
+                <span class="cip">Streamlit</span>
+                <span class="cip">Genetik algoritma</span>
+                <span class="cip">Sinir ağları</span>
+            </div>
+            <div class="proje-detay" id="detay-07" hidden>
+                <p>Oyuncu verisinden başarım tahmini yapan model ile bütçe ve formasyon kısıtlarını gözeten genetik algoritma birlikte çalışır; sonuç Streamlit arayüzünde etkileşimli olarak sunulur.</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/fc26_squad_optimizer" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>Depo</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-07"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-        function ac(gorsel) {
-            var kap = gorsel.closest('.plakalar');
-            var kaynaklar = kap
-                ? Array.prototype.slice.call(kap.querySelectorAll('img[data-buyut]'))
-                : [gorsel];
+          <article class="kart proje" data-kategori="ai">
+            <div class="proje-ust">
+              <span class="hap">Görüntü işleme</span>
+            </div>
+            <h3>DeskFinder: Masa Doluluk Tespiti</h3>
+            <p class="kapsam">Model: YOLO · Kullanım: Kütüphane masaları</p>
+            <p class="ozet">Kütüphanede boş masa ararken kaybedilen zamanı ortadan kaldırmak için geliştirdim. Masa alanı içindeki nesneler YOLO ile gerçek zamanlı tespit edilir; kitap, dizüstü bilgisayar, çanta veya insan görülen masa dolu, görülmeyen masa boş olarak işaretlenir.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">2</span><span class="metrik-ad">Masa durumu</span></div>
+                <div class="metrik"><span class="metrik-deger">4</span><span class="metrik-ad">Takip edilen nesne</span></div>
+                <div class="metrik"><span class="metrik-deger">config.json</span><span class="metrik-ad">Alan tanımları</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">Python</span>
+                <span class="cip">OpenCV</span>
+                <span class="cip">YOLO</span>
+                <span class="cip">NumPy</span>
+                <span class="cip">JSON</span>
+            </div>
+            <div class="proje-detay" id="detay-08" hidden>
+                <p>Masa alanları config.json dosyasında kalıcı olarak saklanır ve düzenleme modu sayesinde yeniden çizilebilir. Nesne doğruluk eşikleri ayarlanarak algılama hassasiyeti kontrol edilir.</p>
+                <p>Yalnızca masa bölgesi içindeki nesneler işaretlendiği için görüntü sade kalır ve kullanıcı salona girmeden önce boş masaları görebilir.</p>
+                <div class="plakalar">
+                  <figure class="plaka"><img src="images/deskfinder_1.jpg" alt="DeskFinder masa alanı tespiti" data-buyut data-alt="DeskFinder: masa alanı tespiti" loading="lazy"><figcaption>Masa alanı tespiti</figcaption></figure>
+                  <figure class="plaka"><img src="images/deskfinder_2.jpg" alt="DeskFinder nesne etiketleme" data-buyut data-alt="DeskFinder: nesne etiketleme" loading="lazy"><figcaption>Nesne etiketleme</figcaption></figure>
+                  <figure class="plaka"><img src="images/deskfinder_3.jpg" alt="DeskFinder doluluk durumu" data-buyut data-alt="DeskFinder: doluluk durumu" loading="lazy"><figcaption>Doluluk durumu</figcaption></figure>
+                </div>
+                <p class="ipucu"><span class="ikon" aria-hidden="true">zoom_in</span>Görseli büyütmek için tıklayın</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/DeskFinder" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>GitHub: DeskFinder</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-08"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-            seri = kaynaklar.map(function (img) {
-                return { src: img.src, alt: img.getAttribute('data-alt') || img.alt };
-            });
-            sira = kaynaklar.indexOf(gorsel);
-            if (sira < 0) { sira = 0; }
+          <article class="kart proje" data-kategori="app">
+            <div class="proje-ust">
+              <span class="hap">Mobil uygulama</span>
+              <span class="hap hap-notr">Yayında</span>
+            </div>
+            <h3>Mediko: Yemek &amp; Bakiye</h3>
+            <p class="kapsam">Platform: iOS, Android</p>
+            <p class="ozet">Öğrencilerin günlük yemek menüsünü görüntülemesi ve kart bakiyesini sorgulaması için Flutter ile geliştirdiğim uygulama. Bakiye sorgulama, okulun mevcut sistemine entegre çalışır ve güncel hesap bilgisini anlık olarak getirir.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">200+</span><span class="metrik-ad">Aktif kullanıcı</span></div>
+                <div class="metrik"><span class="metrik-deger">2</span><span class="metrik-ad">Mağaza</span></div>
+                <div class="metrik"><span class="metrik-deger">0 ₺</span><span class="metrik-ad">Kullanım bedeli</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">Flutter</span>
+                <span class="cip">Dart</span>
+                <span class="cip">iOS</span>
+                <span class="cip">Android</span>
+                <span class="cip">HTML ayrıştırma</span>
+            </div>
+            <div class="proje-detay" id="detay-09" hidden>
+                <p>Bakiye yetersiz olduğunda uygulama kullanıcıyı uyarır ve bakiye yükleme sayfasına yönlendirir. Yemek menüleri okulun web sitesinden HTML ayrıştırma yöntemiyle anlık olarak çekilir, böylece içerik manuel müdahale olmadan güncel kalır.</p>
+                <p>Uygulama iOS ve Android üzerinde aynı Flutter kod tabanından yayınlanıyor ve 200'ün üzerinde öğrenci tarafından aktif olarak kullanılıyor.</p>
+                <div class="plakalar">
+                  <figure class="plaka"><img src="images/mediko_1.jpeg" alt="Mediko günlük yemek menüsü ekranı" data-buyut data-alt="Mediko: günlük yemek menüsü ekranı" loading="lazy"><figcaption>Günlük menü ekranı</figcaption></figure>
+                  <figure class="plaka"><img src="images/mediko_2.jpeg" alt="Mediko bakiye sorgulama ekranı" data-buyut data-alt="Mediko: bakiye sorgulama ekranı" loading="lazy"><figcaption>Bakiye sorgulama ekranı</figcaption></figure>
+                </div>
+                <p class="ipucu"><span class="ikon" aria-hidden="true">zoom_in</span>Görseli büyütmek için tıklayın</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://apps.apple.com/tr/app/mediko-yemek-bakiye/id6753680225?l=tr" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">phone_iphone</span>App Store</a>
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://play.google.com/store/apps/details?id=com.erhanyukselturgut.mediko" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">android</span>Google Play</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-09"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-            goster();
-            buyutec.classList.add('acik');
-            document.body.style.overflow = 'hidden';
-        }
+          <article class="kart proje" data-kategori="app">
+            <div class="proje-ust">
+              <span class="hap">Mobil uygulama</span>
+            </div>
+            <h3>Akıllı Kampüs: Olay Bildirim Sistemi</h3>
+            <p class="kapsam">Kapsam: Ekip projesi · Roller: User, Admin, Super Admin</p>
+            <p class="ozet">Üniversite kampüsünde meydana gelen acil sağlık durumları, güvenlik ihlalleri ve çevresel problemlerin mobil uygulama üzerinden raporlanmasını sağlar. Sözlü bildirim yerine konum tabanlı ve görsel destekli bir altyapı sunar; kullanıcılar olayları kampüs haritası üzerinde görüntüler ve bildirim durumunu takip eder.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">3</span><span class="metrik-ad">Kullanıcı rolü</span></div>
+                <div class="metrik"><span class="metrik-deger">8</span><span class="metrik-ad">Belgelenen ekran</span></div>
+                <div class="metrik"><span class="metrik-deger">4</span><span class="metrik-ad">Servis katmanı</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">Flutter</span>
+                <span class="cip">Node.js</span>
+                <span class="cip">MSSQL</span>
+                <span class="cip">Firebase Storage</span>
+            </div>
+            <div class="proje-detay" id="detay-10" hidden>
+                <p>Sistem mimarisi üç rol üzerine kurulu. Kullanıcı yeni bildirim oluşturur ve haritada olayları görür. Admin, kendi üniversitesine ait bildirimleri yönetir ve acil uyarı gönderir. Super Admin, tüm üniversiteler genelinde kullanıcı ve bildirim yönetimini yürütür.</p>
+                <p>Uygulama çoklu platform desteği için Flutter ile geliştirildi. Sunucu tarafında Node.js ile asenkron çalışan bir API mimarisi kuruldu, kullanıcı ve bildirim verileri MSSQL üzerinde saklanıyor, bildirimlere eklenen görseller Firebase Storage üzerinde tutuluyor.</p>
+                <p>Bu projede mobil uygulamanın kullanıcı arayüzünü geliştirdim, MSSQL veritabanı yapısını kurdum ve Node.js API servislerini mobil uygulamaya entegre ettim.</p>
+                <div class="plakalar">
+                  <figure class="plaka"><img src="images/akillikampus_1.jpeg" alt="Akıllı Kampüs kullanıcı ana sayfası" data-buyut data-alt="Akıllı Kampüs: kullanıcı ana sayfası" loading="lazy"><figcaption>Kullanıcı ana sayfası</figcaption></figure>
+                  <figure class="plaka"><img src="images/akillikampus_4.jpeg" alt="Akıllı Kampüs kampüs haritası" data-buyut data-alt="Akıllı Kampüs: kampüs haritası" loading="lazy"><figcaption>Kampüs haritası</figcaption></figure>
+                  <figure class="plaka"><img src="images/akillikampus_3.jpeg" alt="Akıllı Kampüs bildirim oluşturma" data-buyut data-alt="Akıllı Kampüs: yeni bildirim oluşturma" loading="lazy"><figcaption>Bildirim oluşturma</figcaption></figure>
+                  <figure class="plaka"><img src="images/akillikampus_2.jpeg" alt="Akıllı Kampüs bildirim listesi" data-buyut data-alt="Akıllı Kampüs: üniversitedeki tüm bildirimler" loading="lazy"><figcaption>Bildirim listesi</figcaption></figure>
+                  <figure class="plaka"><img src="images/akillikampus_5.jpeg" alt="Akıllı Kampüs filtreleme menüsü" data-buyut data-alt="Akıllı Kampüs: bildirim türüne göre filtreleme" loading="lazy"><figcaption>Filtreleme menüsü</figcaption></figure>
+                  <figure class="plaka"><img src="images/akillikampus_6.jpeg" alt="Akıllı Kampüs ayarlar sayfası" data-buyut data-alt="Akıllı Kampüs: kullanıcı ayarları" loading="lazy"><figcaption>Kullanıcı ayarları</figcaption></figure>
+                  <figure class="plaka"><img src="images/akillikampus_7.jpeg" alt="Akıllı Kampüs admin ana sayfası" data-buyut data-alt="Akıllı Kampüs: üniversite admini ana sayfası" loading="lazy"><figcaption>Admin ana sayfası</figcaption></figure>
+                  <figure class="plaka"><img src="images/akillikampus_8.jpeg" alt="Akıllı Kampüs acil durum bildirimi" data-buyut data-alt="Akıllı Kampüs: super admin acil durum bildirimi" loading="lazy"><figcaption>Acil durum bildirimi</figcaption></figure>
+                </div>
+                <p class="ipucu"><span class="ikon" aria-hidden="true">zoom_in</span>Görseli büyütmek için tıklayın</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/Akilli_Kampus_Mobil_Uygulamasi" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">code</span>GitHub: Akilli_Kampus_Mobil_Uygulamasi</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-10"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
 
-        function kapat() {
-            buyutec.classList.remove('acik');
-            document.body.style.overflow = '';
-        }
+          <article class="kart proje" data-kategori="app">
+            <div class="proje-ust">
+              <span class="hap">Web platformu</span>
+              <span class="hap hap-notr">Canlıda</span>
+            </div>
+            <h3>Diyetisyen Blog Platformu</h3>
+            <p class="kapsam">Adres: dytlalenurkacar.com</p>
+            <p class="ozet">Next.js ve TypeScript ile geliştirdiğim, SEO uyumlu bir blog platformu. İçerik yönetimi için Payload CMS entegre edildi; özelleştirilmiş admin paneli üzerinden kategori, yazı, medya ve kullanıcı yönetimi yapılıyor.</p>
+            <div class="metrikler metrik-uc">
+                <div class="metrik"><span class="metrik-deger">4</span><span class="metrik-ad">Yönetilen koleksiyon</span></div>
+                <div class="metrik"><span class="metrik-deger">GraphQL</span><span class="metrik-ad">Veri erişimi</span></div>
+                <div class="metrik"><span class="metrik-deger">Canlıda</span><span class="metrik-ad">Yayın durumu</span></div>
+            </div>
+            <div class="cipler">
+                <span class="cip">Next.js</span>
+                <span class="cip">TypeScript</span>
+                <span class="cip">Payload CMS</span>
+                <span class="cip">MongoDB</span>
+                <span class="cip">Cloudinary</span>
+                <span class="cip">GraphQL</span>
+            </div>
+            <div class="proje-detay" id="detay-11" hidden>
+                <p>Veri saklama katmanında MongoDB kullandım, böylece esnek ve ölçeklenebilir bir veri yapısı elde ettim. Görsel ve medya dosyalarının yönetimi için Cloudinary entegrasyonu kurdum; dosya yükleme, optimizasyon ve hızlı erişim bu katman üzerinden çalışıyor.</p>
+                <p>GraphQL API desteğiyle esnek veri erişimi sundum. Ön yüzde dinamik sayfa yönlendirmeleri, hızlı arama ve sayfalama gibi özellikler yer alıyor. Kodun sürdürülebilirliği için component tabanlı mimari ve kapsamlı testler kullandım.</p>
+                <div class="plakalar">
+                  <figure class="plaka"><img src="images/dyt-1.jpg" alt="Diyetisyen blog ana sayfası" data-buyut data-alt="Diyetisyen blog: ana sayfa" loading="lazy"><figcaption>Ana sayfa</figcaption></figure>
+                  <figure class="plaka"><img src="images/dyt-2.jpg" alt="Blog yazısı detay sayfası" data-buyut data-alt="Diyetisyen blog: yazı detay sayfası 1" loading="lazy"><figcaption>Yazı detayı</figcaption></figure>
+                  <figure class="plaka"><img src="images/dyt-3.jpg" alt="Blog yazısı detay sayfası" data-buyut data-alt="Diyetisyen blog: yazı detay sayfası 2" loading="lazy"><figcaption>Yazı detayı</figcaption></figure>
+                  <figure class="plaka"><img src="images/dyt-4.jpg" alt="Kategoriler sayfası" data-buyut data-alt="Diyetisyen blog: kategoriler sayfası" loading="lazy"><figcaption>Kategoriler</figcaption></figure>
+                  <figure class="plaka"><img src="images/dyt-5.jpg" alt="Blog arama sayfası" data-buyut data-alt="Diyetisyen blog: arama sayfası" loading="lazy"><figcaption>Arama</figcaption></figure>
+                  <figure class="plaka"><img src="images/dyt-6.jpg" alt="Payload CMS admin paneli" data-buyut data-alt="Diyetisyen blog: admin paneli 1" loading="lazy"><figcaption>Admin paneli</figcaption></figure>
+                  <figure class="plaka"><img src="images/dyt-7.jpg" alt="Payload CMS admin paneli" data-buyut data-alt="Diyetisyen blog: admin paneli 2" loading="lazy"><figcaption>Admin paneli</figcaption></figure>
+                  <figure class="plaka"><img src="images/dyt-8.jpg" alt="Payload CMS admin paneli" data-buyut data-alt="Diyetisyen blog: admin paneli 3" loading="lazy"><figcaption>Admin paneli</figcaption></figure>
+                </div>
+                <p class="ipucu"><span class="ikon" aria-hidden="true">zoom_in</span>Görseli büyütmek için tıklayın</p>
+            </div>
+            <div class="proje-alt">
+              <div class="baglantilar">
+                <a class="dugme dugme-kucuk dugme-cerceve" href="https://www.dytlalenurkacar.com/" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">open_in_new</span>dytlalenurkacar.com</a>
+              </div>
+              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-11"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        function kaydir(adim) {
-            sira = (sira + adim + seri.length) % seri.length;
-            goster();
-        }
+    <section id="yarismalar" class="bolum bant">
+      <div class="kap yigin">
+        <div class="bolum-bas">
+          <h2>Yarışmalar ve Takımlar</h2>
+          <p>Takımlar, yarışmalar ve programlar.</p>
+        </div>
+        <div class="olaylar">
+          <article class="kart olay">
+            <div class="olay-bas">
+              <h3>TEKNOFEST Savaşan İHA Yarışması</h3>
+              <p class="olay-meta"><span class="hap">2025 – 2026</span> ATA AIT Simurg takımı</p>
+            </div>
+            <p>Finalist. Final uçuşlarında görev aldım; ArduPilot ve PX4 altyapısıyla otonom uçuş ve görev algoritmaları geliştiren ekipte çalıştım, yer kontrol arayüzünü Python ve PyQt5 ile kodladım.</p>
+          </article>
+          <article class="kart olay">
+            <div class="olay-bas">
+              <h3>SAYZEK ATP</h3>
+              <p class="olay-meta"><span class="hap">2025 – 2026</span> Savunma Sanayii Başkanlığı</p>
+            </div>
+            <p>Yapay Zekâ Yetenek Kümelenmesi programında 70 kişilik ekip bünyesinde Ar-Ge öğrencisi olarak uç cihazlarda çalışan nesne tespit modelleri üzerine çalıştım.</p>
+          </article>
+          <article class="kart olay">
+            <div class="olay-bas">
+              <h3>Turkcell CodeNight 2026</h3>
+              <p class="olay-meta"><span class="hap">2026</span> TelcoGuard</p>
+            </div>
+            <p>Baz istasyonu telemetrisinde gerçek zamanlı anomali tespiti ve şebeke operasyon merkezi izleme platformu geliştiren ekipte yer aldım.</p>
+          </article>
+          <article class="kart olay">
+            <div class="olay-bas">
+              <h3>Mühendislik Buluşması 2025</h3>
+              <p class="olay-meta"><span class="hap">2025</span> Yüksek Teknoloji Topluluğu</p>
+            </div>
+            <p>Yönetim kurulu üyesi olarak 200'ün üzerinde katılımcının yer aldığı etkinliğin organizasyonunu yürüttüm.</p>
+          </article>
+          <article class="kart olay">
+            <div class="olay-bas">
+              <h3>Uluslararası TAGRA 2024 Konferansı</h3>
+              <p class="olay-meta"><span class="hap">2024</span> Yüksek Teknoloji Topluluğu</p>
+            </div>
+            <p>Konferansın organizasyon ekibinde görev aldım.</p>
+          </article>
+          <article class="kart olay">
+            <div class="olay-bas">
+              <h3>TEKNOFEST</h3>
+              <p class="olay-meta"><span class="hap">2023 – 2025</span> Atec takımı</p>
+            </div>
+            <p>Yüksek Teknoloji Topluluğu bünyesindeki Atec takımıyla TEKNOFEST finalistliği elde ettik.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        document.querySelectorAll('img[data-buyut]').forEach(function (gorsel) {
-            gorsel.addEventListener('click', function () { ac(gorsel); });
-        });
+    <section id="iletisim" class="bolum">
+      <div class="kap yigin">
+        <div class="bolum-bas">
+          <h2>İletişim</h2>
+          <p>Yazışma ve bağlantılar.</p>
+        </div>
+        <div class="izgara izgara-4">
+          <a class="kart iletisim" href="mailto:erhanyukselturgut@gmail.com"><span class="ikon kutu-ikon" aria-hidden="true">mail</span><span><span class="iletisim-ad">E-posta</span><span class="iletisim-deger">erhanyukselturgut@gmail.com</span></span></a>
+          <a class="kart iletisim" href="https://www.linkedin.com/in/erhan-y%C3%BCksel-turgut-b098172b8/" target="_blank" rel="noopener"><span class="ikon kutu-ikon" aria-hidden="true">work</span><span><span class="iletisim-ad">LinkedIn</span><span class="iletisim-deger">erhan-yüksel-turgut</span></span></a>
+          <a class="kart iletisim" href="https://github.com/Yukseltt" target="_blank" rel="noopener"><span class="ikon kutu-ikon" aria-hidden="true">code</span><span><span class="iletisim-ad">GitHub</span><span class="iletisim-deger">github.com/Yukseltt</span></span></a>
+          <a class="kart iletisim" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon kutu-ikon" aria-hidden="true">description</span><span><span class="iletisim-ad">Özgeçmiş</span><span class="iletisim-deger">CV_ErhanYukselTurgut.pdf</span></span></a>
+        </div>
+      </div>
+    </section>
 
-        document.getElementById('buyutec-kapat').addEventListener('click', kapat);
-        document.getElementById('buyutec-onceki').addEventListener('click', function () { kaydir(-1); });
-        document.getElementById('buyutec-sonraki').addEventListener('click', function () { kaydir(1); });
+  </main>
 
-        buyutec.addEventListener('click', function (olay) {
-            if (olay.target === buyutec) { kapat(); }
-        });
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <p>&copy; 2026 Erhan Yüksel Turgut · Bilgisayar Mühendisi</p>
+      <nav aria-label="Yasal">
+        <a href="gizlilik.html">Gizlilik</a>
+        <a href="kullanim-kosullari.html">Kullanım Koşulları</a>
+      </nav>
+    </div>
+  </footer>
 
-        document.addEventListener('keydown', function (olay) {
-            if (!buyutec.classList.contains('acik')) { return; }
-            if (olay.key === 'Escape') { kapat(); }
-            if (olay.key === 'ArrowLeft') { kaydir(-1); }
-            if (olay.key === 'ArrowRight') { kaydir(1); }
-        });
-    </script>
+  <div class="buyutec" id="buyutec" role="dialog" aria-modal="true" aria-labelledby="buyutec-alt" hidden>
+    <div class="kart buyutec-kart">
+      <div class="buyutec-ust">
+        <p class="buyutec-alt" id="buyutec-alt"></p>
+        <button type="button" class="ikon-dugme" id="buyutec-kapat" aria-label="Görseli kapat"><span class="ikon" aria-hidden="true">close</span></button>
+      </div>
+      <img id="buyutec-gorsel" alt="">
+      <div class="buyutec-gezinme" id="buyutec-gezinme">
+        <button type="button" class="dugme dugme-kucuk dugme-cerceve" id="buyutec-onceki"><span class="ikon" aria-hidden="true">chevron_left</span>Önceki</button>
+        <button type="button" class="dugme dugme-kucuk dugme-cerceve" id="buyutec-sonraki">Sonraki<span class="ikon" aria-hidden="true">chevron_right</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="site.js"></script>
 </body>
 
 </html>
