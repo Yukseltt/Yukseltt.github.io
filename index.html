@@ -88,14 +88,14 @@
         <div class="hero-metin">
           <span class="hap">Bilgisayar Mühendisi</span>
           <h1>Erhan Yüksel Turgut</h1>
-          <p class="hero-ozet">Makine öğrenmesi, derin öğrenme ve doğal dil işleme üzerine çalışan, 2026 mezunu bir bilgisayar mühendisiyim. RAG sistemlerinde retrieval, reranking, embedding fine-tune ve değerlendirme üzerine çalıştım; bilgisayarlı görüde tespit, segmentasyon ve çıkarım optimizasyonu deneyimim var. Kararlarımı ölçerek veriyor, işe yaramayan yöntemleri de raporluyorum.</p>
+          <p class="hero-ozet">Makine öğrenmesi, derin öğrenme ve doğal dil işleme üzerine çalışan, 2026 mezunu bir bilgisayar mühendisiyim. RAG sistemlerinde retrieval, reranking, embedding fine-tune ve değerlendirme üzerine çalıştım; bilgisayarlı görüde tespit, segmentasyon ve çıkarım optimizasyonu deneyimim var.</p>
           <div class="hero-dugmeler">
             <a class="dugme dugme-ana" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">download</span>CV indir</a>
             <a class="dugme dugme-cerceve" href="#projeler">13 projeyi incele</a>
           </div>
           <dl class="kunye">
             <div><dt>Eğitim</dt><dd>Atatürk Üniversitesi, Bilgisayar Mühendisliği (2022 – 2026)</dd></div>
-            <div><dt>Konum</dt><dd>İstanbul</dd></div>
+            <div><dt>Konum</dt><dd>Üsküdar, İstanbul</dd></div>
             <div><dt>Yayında</dt><dd>Mediko: App Store ve Google Play / dytlalenurkacar.com</dd></div>
           </dl>
         </div>
@@ -120,7 +120,7 @@
           <article class="kart alan">
             <span class="ikon alan-ikon" aria-hidden="true">visibility</span>
             <h3>Bilgisayarlı Görü</h3>
-            <p>PeraSoft stajında mamografi, ultrason ve MR verilerinde tespit, segmentasyon ve çıkarım optimizasyonu yaptım. SAYZEK ATP'de havadan görüntülerde nesne tespiti modellerini karşılaştırdım; MR sınıflandırmasında kendi CNN'imi sıfırdan eğittim.</p>
+            <p>PeraSoft stajında mamografi, ultrason ve MR verilerinde tespit, segmentasyon ve çıkarım optimizasyonu yaptım. SAYZEK ATP'de havadan görüntülerde nesne tespiti modellerini karşılaştırdım; MR sınıflandırmasında ResNet tarzı bir mimariyi yeniden kurup hazır ve hibrit modellerle karşılaştırdım.</p>
           </article>
           <article class="kart alan">
             <span class="ikon alan-ikon" aria-hidden="true">smartphone</span>
@@ -161,7 +161,7 @@
             </div>
             <h3>Ölçülmüş Finans RAG'i</h3>
             <p class="kapsam">Veri: FinanceBench</p>
-            <p class="ozet">Finans belgelerinden kaynak göstererek cevap veren bir RAG hattı kurdum. Test sorularını sonuçlardan önce sabitledim, her yöntemi önceden yazdığım ölçütle denedim ve işe yaramayanları da raporladım.</p>
+            <p class="ozet">Finans belgelerinden kaynak göstererek cevap veren bir RAG hattı kurdum. Test sorularını sonuçlardan önce sabitledim ve her yöntemi önceden yazdığım ölçütle denedim.</p>
             <div class="metrikler metrik-uc">
                 <div class="metrik"><span class="metrik-deger">%43 → %63</span><span class="metrik-ad">Doğruluk, kilitli 51 soru</span></div>
                 <div class="metrik"><span class="metrik-deger">128</span><span class="metrik-ad">İnsan puanıyla kalibrasyon</span></div>
@@ -176,7 +176,6 @@
             </div>
             <div class="proje-detay" id="detay-12" hidden>
                 <p>FinanceBench üzerinde belge yönlendirme, dense arama, cross-encoder reranker ve Gemini okuyucudan oluşan hattı Python ile kurdum. Kilitli 51 soruluk testte, zayıf okuyucu modelle doğruluğu kapalı kitaba göre %43'ten %63'e çıkardı (istatistiksel olarak anlamlı).</p>
-                <p>İşe yaramayan denemeleri (BM25 hibriti, belge künyesi) de raporladım.</p>
                 <p>Cevapları puanlayan LLM yargıcını 128 insan puanıyla kalibre ettim; ikili uyum %94,5.</p>
             </div>
             <div class="proje-alt">
@@ -339,7 +338,7 @@
             </div>
             <h3>MR Görüntülerinden Beyin Tümörü Analizi</h3>
             <p class="kapsam">Veri: 8.277 eğitim, 1.816 test görüntüsü</p>
-            <p class="ozet">ResNet bloklarına dayanan hafif bir CNN'i (EytNet) PyTorch ile yazıp ImageNet ağırlıkları olmadan sıfırdan eğittim. Hazır ve hibrit mimarilerle birlikte 12 modeli aynı veri bölünmesinde karşılaştırdım; en yüksek F1'i EytNet_V1 aldı.</p>
+            <p class="ozet">ResNet tarzı bir CNN mimarisini PyTorch ile yeniden kurup (EytNet) ImageNet ağırlıkları olmadan eğittim. Hazır ve hibrit mimarilerle birlikte 12 modeli aynı veri bölünmesinde karşılaştırdım; en yüksek F1'i EytNet_V1 aldı.</p>
             <div class="metrikler metrik-uc">
                 <div class="metrik"><span class="metrik-deger">0.9950</span><span class="metrik-ad">F1-Score</span></div>
                 <div class="metrik"><span class="metrik-deger">12</span><span class="metrik-ad">Karşılaştırılan model</span></div>
@@ -354,7 +353,7 @@
                 <span class="cip">SWA</span>
             </div>
             <div class="proje-detay" id="detay-04" hidden>
-                <p>Sıfırdan eğittiğim EytNet ailesini (V1, V1_High, V1_Opt, V2, V2_Opt) hazır omurgalar ve hibrit mimarilerle aynı veri setinde karşılaştırdım. 1.816 görüntülük test kümesinde en iyi sonucu EytNet_V1 verdi: F1 0.9950, AUC 0.9994. ImageNet ön eğitimli ResNet50 0.9416, DenseNet121 0.9497 F1 aldı.</p>
+                <p>ResNet tarzı mimariyi yeniden kurarak oluşturduğum EytNet varyantlarını (V1, V1_High, V1_Opt, V2, V2_Opt) hazır omurgalar ve hibrit mimarilerle aynı veri setinde karşılaştırdım. 1.816 görüntülük test kümesinde en iyi sonucu EytNet_V1 verdi: F1 0.9950, AUC 0.9994. ImageNet ön eğitimli ResNet50 0.9416, DenseNet121 0.9497 F1 aldı.</p>
                 <p>V1'in üzerine Depthwise Separable Conv, SE Block, MixUp, SWA ve etiket yumuşatmayı birlikte ekleyen EytNet_V1_Opt varyantı daha iyi genellemedi; F1 0.9464'e düştü. Küçük veri setinde bu tekniklerin toplamı kapasiteyi fazla kısıtlayıp underfitting yarattı.</p>
                 <p>Değerlendirmede doğruluk, kesinlik, duyarlılık, özgüllük, F1, Cohen's Kappa ve AUC birlikte raporlandı; tüm modeller aynı veri bölünmesi ve aynı protokolle ölçüldü. Çalışmanın TensorFlow ile yürüttüğüm ilk sürümü de depoda duruyor.</p>
             </div>
