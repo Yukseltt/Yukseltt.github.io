@@ -91,7 +91,7 @@
           <p class="hero-ozet">Makine öğrenmesi, derin öğrenme ve doğal dil işleme üzerine çalışan, 2026 mezunu bir bilgisayar mühendisiyim. RAG sistemlerinde retrieval, reranking, embedding fine-tune ve değerlendirme üzerine çalıştım; bilgisayarlı görüde tespit, segmentasyon ve çıkarım optimizasyonu deneyimim var.</p>
           <div class="hero-dugmeler">
             <a class="dugme dugme-ana" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">download</span>CV indir</a>
-            <a class="dugme dugme-cerceve" href="#projeler">15 projeyi incele</a>
+            <a class="dugme dugme-cerceve" href="#projeler">14 projeyi incele</a>
           </div>
           <dl class="kunye">
             <div><dt>Eğitim</dt><dd>Atatürk Üniversitesi, Bilgisayar Mühendisliği (2022 – 2026)</dd></div>
@@ -144,12 +144,12 @@
       <div class="kap yigin">
         <div class="proje-bas">
           <div class="bolum-bas">
-            <h2>Projeler <span class="sayac">15</span></h2>
+            <h2>Projeler <span class="sayac">14</span></h2>
             <p>Her projede ne yaptığımı ve ölçtüğüm sonuçları görebilirsin. Görseli olan projelerde görseller detayda.</p>
           </div>
           <div class="filtreler" role="group" aria-label="Proje filtreleri">
-            <button type="button" class="filtre secili" data-filtre="hepsi" aria-pressed="true">Tümü (15)</button>
-            <button type="button" class="filtre" data-filtre="ai" aria-pressed="false">Yapay Zeka (12)</button>
+            <button type="button" class="filtre secili" data-filtre="hepsi" aria-pressed="true">Tümü (14)</button>
+            <button type="button" class="filtre" data-filtre="ai" aria-pressed="false">Yapay Zeka (11)</button>
             <button type="button" class="filtre" data-filtre="app" aria-pressed="false">Mobil ve Web (3)</button>
           </div>
         </div>
@@ -375,38 +375,6 @@
                 <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/CNN-models-optimized-to-run-on-edge-devices" target="_blank" rel="noopener"><svg class="gh" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Proje reposu</a>
               </div>
               <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-03"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
-            </div>
-          </article>
-
-          <article class="kart proje" data-kategori="ai">
-            <div class="proje-ust">
-              <span class="hap">Nesne tespiti</span>
-              <span class="hap hap-notr">Kişisel proje</span>
-            </div>
-            <h3>YOLO11 ile Balon Tespiti</h3>
-            <p class="kapsam">Kapsam: TEKNOFEST Savaşan İHA</p>
-            <p class="ozet">TEKNOFEST Savaşan İHA'daki hedef balonları tespit etmek için veri setini toplayıp etiketledim ve YOLO11s eğittim. Veri setini Roboflow Universe'te CC BY 4.0 lisansıyla yayımladım.</p>
-            <div class="metrikler metrik-uc">
-                <div class="metrik"><span class="metrik-deger">3.639</span><span class="metrik-ad">Görüntülük kendi veri setim</span></div>
-                <div class="metrik"><span class="metrik-deger">0.982</span><span class="metrik-ad">mAP@50, 374 görüntülük test</span></div>
-                <div class="metrik"><span class="metrik-deger">640 px</span><span class="metrik-ad">En iyi giriş boyutu</span></div>
-            </div>
-            <div class="cipler">
-                <span class="cip">YOLO11</span>
-                <span class="cip">Ultralytics</span>
-                <span class="cip">Roboflow</span>
-                <span class="cip">Python</span>
-            </div>
-            <div class="proje-detay" id="detay-15" hidden>
-                <p>Veri seti 2.720 eğitim, 545 doğrulama ve 374 test görüntüsünden oluşuyor, tek sınıf (balloon). Eğitim Ultralytics ile, Colab'da çalışan bir defterde.</p>
-                <p>640 px ile eğitilen model testte mAP@50 0.982, mAP@50-95 0.904 verdi. 1024 px ile eğitilen ikinci model doğruluğu artırmadı (0.979) ve görüntü başına çıkarım süresi 8,5 ms'den 18,5 ms'ye çıktı; bu yüzden 640 px'te kaldım.</p>
-            </div>
-            <div class="proje-alt">
-              <div class="baglantilar">
-                <a class="dugme dugme-kucuk dugme-cerceve" href="https://github.com/Yukseltt/YOLO_balloon_object_detection" target="_blank" rel="noopener"><svg class="gh" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Proje reposu</a>
-                <a class="dugme dugme-kucuk dugme-cerceve" href="https://universe.roboflow.com/yuksel-iuniy/model_1_balloon_detection/dataset/3" target="_blank" rel="noopener"><span class="ikon" aria-hidden="true">dataset</span>Veri seti (Roboflow)</a>
-              </div>
-              <button class="dugme dugme-kucuk dugme-tint detay-ac" type="button" aria-expanded="false" aria-controls="detay-15"><span class="detay-yazi">Detayı görüntüle</span><span class="ikon" aria-hidden="true">expand_more</span></button>
             </div>
           </article>
 
