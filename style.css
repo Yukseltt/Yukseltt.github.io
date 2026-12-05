@@ -209,10 +209,10 @@ p { margin: 0; }
 .proje-detay[hidden] { display: none; }
 .proje-detay.giriyor { animation: belir var(--giris); }
 @keyframes belir { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
-.plakalar { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.plakalar { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
 .plaka { margin: 0; display: flex; flex-direction: column; gap: 4px; }
 .plaka img {
-  width: 100%; height: 120px; object-fit: cover; cursor: zoom-in;
+  width: 100%; height: 170px; object-fit: cover; cursor: zoom-in;
   border: 1px solid var(--cizgi); border-radius: var(--r); background: var(--arka);
   transition: border-color var(--gecis);
 }
