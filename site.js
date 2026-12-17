@@ -19,6 +19,9 @@
       menuDugme.querySelector('.ikon').textContent = acik ? 'close' : 'menu';
     });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', menuKapat); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('acik')) { menuKapat(); menuDugme.focus(); }
+    });
   }
 
   // --- Proje filtresi ---
@@ -137,6 +140,16 @@
       planla();
     });
 
+    // Dokunmatik: yatay kaydırma ile önceki/sonraki (40 px eşik, dikey kaydırmaya karışmaz)
+    var bx = null, by = null;
+    kok.addEventListener('pointerdown', function (e) { if (e.pointerType === 'touch') { bx = e.clientX; by = e.clientY; } });
+    kok.addEventListener('pointerup', function (e) {
+      if (bx === null) { return; }
+      var dx = e.clientX - bx, dy = e.clientY - by;
+      bx = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { git(sira + (dx < 0 ? 1 : -1)); planla(); }
+    });
+    kok.addEventListener('pointercancel', function () { bx = null; });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (g) { gorunur = g[0].isIntersecting; }).observe(kok);
     }
