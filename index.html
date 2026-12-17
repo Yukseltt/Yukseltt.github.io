@@ -12,7 +12,8 @@
     <meta name="author" content="Erhan Yüksel Turgut">
     <meta name="keywords"
         content="Erhan Yüksel Turgut, Bilgisayar Mühendisi, Yapay Zeka, Makine Öğrenmesi, RAG, NLP, LLM, Bilgisayarlı Görü, Python, PyTorch, FastAPI, Portföy">
-    <meta name="theme-color" content="#eff3f6">
+    <meta name="theme-color" content="#eff3f6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0a1017" media="(prefers-color-scheme: dark)">
     <link rel="canonical" href="https://www.erhanyukselturgut.com/">
 
     <!-- Open Graph (LinkedIn / WhatsApp / Facebook önizlemesi) -->
@@ -36,7 +37,8 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Text:wght@500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0,0&display=block" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261205">
+    <script>(function(){var t="acik";try{var s=localStorage.getItem("tema");t=(s==="acik"||s==="koyu")?s:(matchMedia("(prefers-color-scheme: dark)").matches?"koyu":"acik")}catch(e){}document.documentElement.setAttribute("data-tema",t)})()</script>
+    <link rel="stylesheet" href="style.css?v=20261217">
 
     <!-- Yapısal veri (Google için Person şeması) -->
     <script type="application/ld+json">
@@ -75,6 +77,7 @@
         <a href="#iletisim">İletişim</a>
       </nav>
       <div class="ust-sag">
+        <button class="ikon-dugme tema-dugme" id="tema-dugme" type="button" aria-label="Koyu temaya geç"><span class="ikon" aria-hidden="true">dark_mode</span></button>
         <a class="dugme dugme-ana dugme-kucuk" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">description</span>CV.pdf</a>
         <button class="menu-dugme" id="menu-dugme" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><span class="ikon" aria-hidden="true">menu</span></button>
       </div>
@@ -83,24 +86,100 @@
 
   <main id="icerik">
 
-    <section id="hakkimda" class="bolum">
-      <div class="kap hero">
-        <div class="hero-metin">
-          <span class="hap">Bilgisayar Mühendisi</span>
-          <h1>Erhan Yüksel Turgut</h1>
-          <p class="hero-ozet">Makine öğrenmesi, derin öğrenme ve doğal dil işleme üzerine çalışan, 2026 mezunu bir bilgisayar mühendisiyim. RAG sistemlerinde retrieval, reranking, embedding fine-tune ve değerlendirme üzerine çalıştım; bilgisayarlı görüde tespit, segmentasyon ve çıkarım optimizasyonu deneyimim var.</p>
-          <div class="hero-dugmeler">
-            <a class="dugme dugme-ana" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">download</span>CV indir</a>
-            <a class="dugme dugme-cerceve" href="#projeler">14 projeyi incele</a>
+    <section id="hakkimda" class="bolum hero-bolum">
+      <div class="kap">
+        <div class="sahne">
+          <div class="zemin" aria-hidden="true"><span class="zemin-a"></span><span class="zemin-b"></span></div>
+          <div class="hero">
+            <div class="hero-metin">
+              <div class="kimlik">
+                <img src="images/my_photo.jpeg" alt="Erhan Yüksel Turgut" class="portre" data-buyut data-alt="Erhan Yüksel Turgut" width="56" height="56">
+                <span class="hap">Bilgisayar Mühendisi</span>
+              </div>
+              <h1>Erhan Yüksel Turgut</h1>
+              <p class="hero-ozet">Makine öğrenmesi, derin öğrenme ve doğal dil işleme üzerine çalışan, 2026 mezunu bir bilgisayar mühendisiyim. RAG sistemlerinde retrieval, reranking, embedding fine-tune ve değerlendirme üzerine çalıştım; bilgisayarlı görüde tespit, segmentasyon ve çıkarım optimizasyonu deneyimim var.</p>
+              <div class="hero-dugmeler">
+                <a class="dugme dugme-ana" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">download</span>CV indir</a>
+                <a class="dugme dugme-cerceve" href="#projeler">14 projeyi incele</a>
+              </div>
+              <dl class="kunye">
+                <div><dt>Eğitim</dt><dd>Atatürk Üniversitesi, Bilgisayar Mühendisliği (2022 – 2026)</dd></div>
+                <div><dt>Konum</dt><dd>Üsküdar, İstanbul</dd></div>
+                <div><dt>Yayında</dt><dd>Mediko: App Store ve Google Play / dytlalenurkacar.com</dd></div>
+              </dl>
+            </div>
+            <div class="slayt" role="region" aria-roledescription="carousel" aria-label="Projelerden görseller" tabindex="-1">
+          <div class="slayt-sahne" aria-live="off">
+            <figure class="slayt-kare aktif" role="group" aria-roledescription="slayt" aria-label="1 / 6" data-zemin="images/slayt/perasoft.webp">
+              <div class="slayt-gorsel"><img src="images/slayt/perasoft.webp" alt="Ultrason segmentasyonunda üç mimarinin kalite ve hız karşılaştırması" decoding="async"></div>
+              <figcaption>
+                <span class="hap">Medikal görüntü analizi</span>
+                <strong>Medikal Görüntüde Tespit, Segmentasyon ve Gerçek Zamanlı Çıkarım</strong>
+                <p>PeraSoft stajında mamografi, meme ultrasonu ve beyin MR verilerinde tespit, segmentasyon ve sınıflandırma modelleri geliştirdim. Beş alt proje, her biri kendi sonuç raporuyla.</p>
+                <a class="slayt-bag" href="#proje-perasoft">Projeyi incele<span class="ikon" aria-hidden="true">arrow_downward</span></a>
+              </figcaption>
+            </figure>
+            <figure class="slayt-kare" role="group" aria-roledescription="slayt" aria-label="2 / 6" data-zemin="images/slayt/sayzek.webp">
+              <div class="slayt-gorsel"><img src="images/slayt/sayzek.webp" alt="Havadan termal görüntüde insan tespiti çıktısı" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="hap">Nesne tespiti</span>
+                <strong>Havadan Görüntülerde Nesne Tespiti (SAYZEK ATP)</strong>
+                <p>Savunma Sanayii Başkanlığı SAYZEK ATP programında, başvurular arasından seçilen 70 kişilik grupta 3 kişilik ekiple havadan çekilmiş termal ve RGB görüntülerde nesne tespiti üzerine çalıştık. Ekibimiz konu birinciliği elde etti.</p>
+                <a class="slayt-bag" href="#proje-sayzek">Projeyi incele<span class="ikon" aria-hidden="true">arrow_downward</span></a>
+              </figcaption>
+            </figure>
+            <figure class="slayt-kare" role="group" aria-roledescription="slayt" aria-label="3 / 6" data-zemin="images/slayt/deskfinder.webp">
+              <div class="slayt-gorsel"><img src="images/slayt/deskfinder.webp" alt="DeskFinder: masa alanı tespiti" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="hap">Görüntü işleme</span>
+                <strong>DeskFinder: Masa Doluluk Tespiti</strong>
+                <p>Kütüphanede boş masa aramaya giden zamanı azaltmak için geliştirdim. Masa alanı içindeki nesneler YOLO ile gerçek zamanlı tespit edilir; insan, çanta, dizüstü bilgisayar, kitap, şişe veya fincan görülen masa dolu, görülmeyen masa boş olarak işaretlenir.</p>
+                <a class="slayt-bag" href="#proje-deskfinder">Projeyi incele<span class="ikon" aria-hidden="true">arrow_downward</span></a>
+              </figcaption>
+            </figure>
+            <figure class="slayt-kare" role="group" aria-roledescription="slayt" aria-label="4 / 6" data-zemin="images/slayt/mediko.webp">
+              <div class="slayt-gorsel"><img src="images/slayt/mediko.webp" alt="Mediko: günlük yemek menüsü ekranı" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="hap">Mobil uygulama</span>
+                <strong>Mediko: Yemek &amp; Bakiye</strong>
+                <p>Öğrencilerin günlük yemek menüsünü görüntülemesi ve kart bakiyesini sorgulaması için Flutter ile geliştirdiğim uygulama. Bakiye sorgulama, okulun mevcut sistemine entegre çalışır ve güncel hesap bilgisini anlık olarak getirir.</p>
+                <a class="slayt-bag" href="#proje-mediko">Projeyi incele<span class="ikon" aria-hidden="true">arrow_downward</span></a>
+              </figcaption>
+            </figure>
+            <figure class="slayt-kare" role="group" aria-roledescription="slayt" aria-label="5 / 6" data-zemin="images/slayt/akilli-kampus.webp">
+              <div class="slayt-gorsel"><img src="images/slayt/akilli-kampus.webp" alt="Akıllı Kampüs: kullanıcı ana sayfası" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="hap">Mobil uygulama</span>
+                <strong>Akıllı Kampüs: Olay Bildirim Sistemi</strong>
+                <p>Üniversite kampüsünde meydana gelen acil sağlık durumları, güvenlik ihlalleri ve çevresel problemlerin mobil uygulama üzerinden raporlanmasını sağlar. Sözlü bildirim yerine konum tabanlı ve görsel destekli bir altyapı sunar; kullanıcılar olayları kampüs haritası üzerinde görüntüler ve bildirim durumunu takip eder.</p>
+                <a class="slayt-bag" href="#proje-akilli-kampus">Projeyi incele<span class="ikon" aria-hidden="true">arrow_downward</span></a>
+              </figcaption>
+            </figure>
+            <figure class="slayt-kare" role="group" aria-roledescription="slayt" aria-label="6 / 6" data-zemin="images/slayt/diyetisyen.webp">
+              <div class="slayt-gorsel"><img src="images/slayt/diyetisyen.webp" alt="Diyetisyen blog: ana sayfa" loading="lazy" decoding="async"></div>
+              <figcaption>
+                <span class="hap">Web platformu</span>
+                <strong>Diyetisyen Blog Platformu</strong>
+                <p>Next.js ve TypeScript ile geliştirdiğim, SEO uyumlu bir blog platformu. İçerik yönetimi için Payload CMS entegre edildi; özelleştirilmiş admin paneli üzerinden kategori, yazı, medya ve kullanıcı yönetimi yapılıyor.</p>
+                <a class="slayt-bag" href="#proje-diyetisyen">Projeyi incele<span class="ikon" aria-hidden="true">arrow_downward</span></a>
+              </figcaption>
+            </figure>
           </div>
-          <dl class="kunye">
-            <div><dt>Eğitim</dt><dd>Atatürk Üniversitesi, Bilgisayar Mühendisliği (2022 – 2026)</dd></div>
-            <div><dt>Konum</dt><dd>Üsküdar, İstanbul</dd></div>
-            <div><dt>Yayında</dt><dd>Mediko: App Store ve Google Play / dytlalenurkacar.com</dd></div>
-          </dl>
+          <div class="slayt-nokta-sira">
+            <button type="button" class="slayt-nokta" aria-label="1. slayt: Medikal Görüntüde Tespit, Segmentasyon ve Gerçek Zamanlı Çıkarım" aria-current="true"></button>
+            <button type="button" class="slayt-nokta" aria-label="2. slayt: Havadan Görüntülerde Nesne Tespiti (SAYZEK ATP)"></button>
+            <button type="button" class="slayt-nokta" aria-label="3. slayt: DeskFinder: Masa Doluluk Tespiti"></button>
+            <button type="button" class="slayt-nokta" aria-label="4. slayt: Mediko: Yemek &amp; Bakiye"></button>
+            <button type="button" class="slayt-nokta" aria-label="5. slayt: Akıllı Kampüs: Olay Bildirim Sistemi"></button>
+            <button type="button" class="slayt-nokta" aria-label="6. slayt: Diyetisyen Blog Platformu"></button>
+          </div>
+          <div class="slayt-denetim">
+            <button type="button" class="ikon-dugme slayt-onceki" aria-label="Önceki slayt"><span class="ikon" aria-hidden="true">chevron_left</span></button>
+            <button type="button" class="ikon-dugme slayt-durdur" aria-label="Slaytı durdur"><span class="ikon" aria-hidden="true">pause</span></button>
+            <button type="button" class="ikon-dugme slayt-sonraki" aria-label="Sonraki slayt"><span class="ikon" aria-hidden="true">chevron_right</span></button>
+          </div>
         </div>
-        <div class="kart portre-kart">
-          <img src="images/my_photo.jpeg" alt="Erhan Yüksel Turgut" class="portre" data-buyut data-alt="Erhan Yüksel Turgut">
+          </div>
         </div>
       </div>
     </section>
@@ -299,7 +378,7 @@
             </div>
           </article>
 
-          <article class="kart proje" data-kategori="ai">
+          <article class="kart proje" id="proje-perasoft" data-kategori="ai">
             <div class="proje-ust">
               <span class="hap">Medikal görüntü analizi</span>
               <span class="hap hap-notr">Staj · PeraSoft</span>
@@ -339,7 +418,7 @@
             </div>
           </article>
 
-          <article class="kart proje" data-kategori="ai">
+          <article class="kart proje" id="proje-sayzek" data-kategori="ai">
             <div class="proje-ust">
               <span class="hap">Nesne tespiti</span>
               <span class="hap hap-notr">Bursiyer · SAYZEK ATP</span>
@@ -474,7 +553,7 @@
             </div>
           </article>
 
-          <article class="kart proje" data-kategori="ai">
+          <article class="kart proje" id="proje-deskfinder" data-kategori="ai">
             <div class="proje-ust">
               <span class="hap">Görüntü işleme</span>
               <span class="hap hap-notr">Kişisel proje</span>
@@ -541,7 +620,7 @@
             </div>
           </article>
 
-          <article class="kart proje" data-kategori="app">
+          <article class="kart proje" id="proje-mediko" data-kategori="app">
             <div class="proje-ust">
               <span class="hap">Mobil uygulama</span>
               <span class="hap hap-notr">Yayında</span>
@@ -579,7 +658,7 @@
             </div>
           </article>
 
-          <article class="kart proje" data-kategori="app">
+          <article class="kart proje" id="proje-akilli-kampus" data-kategori="app">
             <div class="proje-ust">
               <span class="hap">Mobil uygulama</span>
               <span class="hap hap-notr">Ekip projesi</span>
@@ -622,7 +701,7 @@
             </div>
           </article>
 
-          <article class="kart proje" data-kategori="app">
+          <article class="kart proje" id="proje-diyetisyen" data-kategori="app">
             <div class="proje-ust">
               <span class="hap">Web platformu</span>
               <span class="hap hap-notr">Canlıda</span>
@@ -781,7 +860,8 @@
     </div>
   </div>
 
-  <script src="site.js?v=20261205"></script>
+  <script src="tema.js?v=20261217"></script>
+  <script src="site.js?v=20261217"></script>
 </body>
 
 </html>

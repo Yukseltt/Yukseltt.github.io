@@ -51,6 +51,102 @@
     });
   });
 
+  // --- Hero proje slaydı ---
+  // 6 sn'de bir ilerler. Üzerine gelince ya da odak içindeyken durur; kullanıcının durdurması kalıcıdır.
+  // Hareketi azalt ayarında otomatik oynatma hiç başlamaz ve durdur düğmesi gösterilmez.
+  (function () {
+    var kok = document.querySelector('.slayt');
+    if (!kok) { return; }
+    var kareler = Array.prototype.slice.call(kok.querySelectorAll('.slayt-kare'));
+    var noktalar = Array.prototype.slice.call(kok.querySelectorAll('.slayt-nokta'));
+    var sahne = kok.querySelector('.slayt-sahne');
+    var durdurDugme = kok.querySelector('.slayt-durdur');
+    var zeminler = [document.querySelector('.zemin-a'), document.querySelector('.zemin-b')];
+    var azalt = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var sira = 0;
+    var zeminSira = 0;
+    var zamanlayici = null;
+    var kullaniciDurdurdu = false;
+    var gecici = false;      // fare üstünde ya da odak içinde
+    var gorunur = true;      // hero ekranda mı
+
+    function zeminYaz(i) {
+      var ust = zeminler[zeminSira ^ 1];
+      var alt = zeminler[zeminSira];
+      if (!ust || !alt) { return; }
+      ust.style.backgroundImage = 'url("' + kareler[i].getAttribute('data-zemin') + '")';
+      ust.classList.add('gorunur');
+      alt.classList.remove('gorunur');
+      zeminSira ^= 1;
+    }
+
+    function git(i) {
+      sira = (i + kareler.length) % kareler.length;
+      kareler.forEach(function (k, n) {
+        var aktif = n === sira;
+        k.classList.toggle('aktif', aktif);
+        k.setAttribute('aria-hidden', aktif ? 'false' : 'true');
+        k.inert = !aktif;
+      });
+      noktalar.forEach(function (d, n) {
+        if (n === sira) { d.setAttribute('aria-current', 'true'); } else { d.removeAttribute('aria-current'); }
+      });
+      zeminYaz(sira);
+    }
+
+    function oynuyor() { return !azalt.matches && !kullaniciDurdurdu && !gecici && gorunur && !document.hidden; }
+
+    function durumuYansit() {
+      // Otomatik dönerken ekran okuyucuyu susturur, durunca slayt değişimlerini duyurur.
+      sahne.setAttribute('aria-live', (!azalt.matches && !kullaniciDurdurdu && !gecici) ? 'off' : 'polite');
+      durdurDugme.hidden = azalt.matches;
+      var duruyor = kullaniciDurdurdu;
+      durdurDugme.setAttribute('aria-label', duruyor ? 'Slaytı oynat' : 'Slaytı durdur');
+      durdurDugme.querySelector('.ikon').textContent = duruyor ? 'play_arrow' : 'pause';
+    }
+
+    function planla() {
+      if (zamanlayici) { clearInterval(zamanlayici); zamanlayici = null; }
+      durumuYansit();
+      if (azalt.matches || kullaniciDurdurdu) { return; }
+      zamanlayici = setInterval(function () { if (oynuyor()) { git(sira + 1); } }, 6000);
+    }
+
+    kok.querySelector('.slayt-onceki').addEventListener('click', function () { git(sira - 1); planla(); });
+    kok.querySelector('.slayt-sonraki').addEventListener('click', function () { git(sira + 1); planla(); });
+    durdurDugme.addEventListener('click', function () { kullaniciDurdurdu = !kullaniciDurdurdu; planla(); });
+    noktalar.forEach(function (d, n) { d.addEventListener('click', function () { git(n); planla(); }); });
+
+    kok.addEventListener('mouseenter', function () { gecici = true; durumuYansit(); });
+    kok.addEventListener('mouseleave', function () { gecici = kok.contains(document.activeElement); durumuYansit(); });
+    kok.addEventListener('focusin', function () { gecici = true; durumuYansit(); });
+    kok.addEventListener('focusout', function (e) {
+      if (!kok.contains(e.relatedTarget)) { gecici = false; durumuYansit(); }
+    });
+    // Yalnız slayt bölgesindeyken oklar çalışır; görsel büyütücüdeki oklarla karışmaz.
+    kok.addEventListener('keydown', function (e) {
+      if (e.altKey || e.ctrlKey || e.metaKey) { return; }
+      var hedef = null;
+      if (e.key === 'ArrowLeft') { hedef = sira - 1; }
+      else if (e.key === 'ArrowRight') { hedef = sira + 1; }
+      else if (e.key === 'Home') { hedef = 0; }
+      else if (e.key === 'End') { hedef = kareler.length - 1; }
+      if (hedef === null) { return; }
+      e.preventDefault();
+      git(hedef);
+      planla();
+    });
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (g) { gorunur = g[0].isIntersecting; }).observe(kok);
+    }
+    if (azalt.addEventListener) { azalt.addEventListener('change', planla); }
+    else if (azalt.addListener) { azalt.addListener(planla); }
+
+    git(0);
+    planla();
+  })();
+
   // --- Görsel büyütme ---
   var buyutec = document.getElementById('buyutec');
   var gorsel = document.getElementById('buyutec-gorsel');

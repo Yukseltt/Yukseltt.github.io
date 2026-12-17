@@ -5,7 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gizlilik / Erhan Yüksel Turgut</title>
-  <meta name="theme-color" content="#eff3f6">
+  <meta name="theme-color" content="#eff3f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a1017" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -13,7 +14,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Text:wght@500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0,0&display=block" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261205">
+  <script>(function(){var t="acik";try{var s=localStorage.getItem("tema");t=(s==="acik"||s==="koyu")?s:(matchMedia("(prefers-color-scheme: dark)").matches?"koyu":"acik")}catch(e){}document.documentElement.setAttribute("data-tema",t)})()</script>
+  <link rel="stylesheet" href="style.css?v=20261217">
 </head>
 
 <body>
@@ -25,6 +27,7 @@
         <span class="marka-ad">Erhan Yüksel Turgut</span>
       </a>
       <div class="ust-sag">
+        <button class="ikon-dugme tema-dugme" id="tema-dugme" type="button" aria-label="Koyu temaya geç"><span class="ikon" aria-hidden="true">dark_mode</span></button>
         <a class="dugme dugme-ana dugme-kucuk" href="CV_ErhanYukselTurgut.pdf" download><span class="ikon" aria-hidden="true">description</span>CV.pdf</a>
       </div>
     </div>
@@ -83,6 +86,7 @@
     </div>
   </footer>
 
+  <script src="tema.js?v=20261217"></script>
 </body>
 
 </html>
