@@ -41,6 +41,41 @@
     });
   });
 
+  // --- Proje şeridi: yana kaydırma, ok düğmeleri, sayaç ---
+  (function () {
+    var serit = document.getElementById('proje-seridi');
+    if (!serit) { return; }
+    var onceki = document.querySelector('.serit-onceki');
+    var sonraki = document.querySelector('.serit-sonraki');
+    var sayi = document.getElementById('serit-sayi');
+    function gorunenler() { return Array.prototype.filter.call(serit.children, function (k) { return !k.hidden; }); }
+    function guncelle() {
+      var liste = gorunenler();
+      var sol = serit.scrollLeft;
+      var ilk = 0;
+      for (var i = 0; i < liste.length; i++) { if (liste[i].offsetLeft - serit.offsetLeft >= sol - 8) { ilk = i; break; } ilk = i; }
+      var sonda = sol + serit.clientWidth >= serit.scrollWidth - 4;
+      onceki.disabled = sol <= 4;
+      sonraki.disabled = sonda;
+      serit.classList.toggle('sonda', sonda);
+      sayi.textContent = liste.length ? (sonda ? liste.length : ilk + 1) + ' / ' + liste.length : '';
+    }
+    function kaydir(yon) {
+      var kart = gorunenler()[0];
+      var adim = kart ? kart.getBoundingClientRect().width + 20 : serit.clientWidth * 0.8;
+      var azalt = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      serit.scrollBy({ left: yon * adim, behavior: azalt ? 'auto' : 'smooth' });
+    }
+    onceki.addEventListener('click', function () { kaydir(-1); });
+    sonraki.addEventListener('click', function () { kaydir(1); });
+    serit.addEventListener('scroll', function () { window.requestAnimationFrame(guncelle); }, { passive: true });
+    window.addEventListener('resize', guncelle);
+    document.querySelectorAll('.filtre').forEach(function (f) {
+      f.addEventListener('click', function () { serit.scrollLeft = 0; window.setTimeout(guncelle, 0); });
+    });
+    guncelle();
+  })();
+
   // --- Proje detayı aç / kapat ---
   document.querySelectorAll('.detay-ac').forEach(function (buton) {
     buton.addEventListener('click', function () {

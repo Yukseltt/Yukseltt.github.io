@@ -38,7 +38,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Text:wght@500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0,0&display=block" rel="stylesheet">
     <script>(function(){var t="acik";try{var s=localStorage.getItem("tema");t=(s==="acik"||s==="koyu")?s:(matchMedia("(prefers-color-scheme: dark)").matches?"koyu":"acik")}catch(e){}document.documentElement.setAttribute("data-tema",t)})()</script>
-    <link rel="stylesheet" href="style.css?v=20261217e">
+    <link rel="stylesheet" href="style.css?v=20261217f">
 
     <!-- Yapısal veri (Google için Person şeması) -->
     <script type="application/ld+json">
@@ -231,7 +231,8 @@
             <button type="button" class="filtre" data-filtre="app" aria-pressed="false">Mobil ve Web (3)</button>
           </div>
         </div>
-        <div class="izgara izgara-2 projeler">
+        <div class="serit">
+        <div class="projeler" id="proje-seridi" role="region" aria-roledescription="yana kaydırılan liste" aria-label="Projeler" tabindex="0">
           <article class="kart proje" data-kategori="ai">
             <div class="proje-ust">
               <span class="hap">RAG / LLM değerlendirme</span>
@@ -744,6 +745,12 @@
             </div>
           </article>
         </div>
+        <div class="serit-denetim">
+          <button type="button" class="ikon-dugme serit-onceki" aria-label="Önceki projeler" aria-controls="proje-seridi"><span class="ikon" aria-hidden="true">chevron_left</span></button>
+          <span class="serit-sayi" id="serit-sayi" aria-hidden="true"></span>
+          <button type="button" class="ikon-dugme serit-sonraki" aria-label="Sonraki projeler" aria-controls="proje-seridi"><span class="ikon" aria-hidden="true">chevron_right</span></button>
+        </div>
+        </div>
       </div>
     </section>
 
@@ -859,8 +866,8 @@
     </div>
   </div>
 
-  <script src="tema.js?v=20261217e"></script>
-  <script src="site.js?v=20261217e"></script>
+  <script src="tema.js?v=20261217f"></script>
+  <script src="site.js?v=20261217f"></script>
 </body>
 
 </html>
