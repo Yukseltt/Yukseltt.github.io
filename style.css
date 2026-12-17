@@ -132,13 +132,13 @@ p { margin: 0; }
 .bolum-bas p { color: var(--yazi-ikincil); }
 
 /* Hap, çip, etiket */
+/* Etiket ve sayılar kutusuz, doğrudan yazı olarak durur */
 .hap {
   display: inline-flex; align-items: center; gap: 6px; align-self: flex-start;
-  padding: 3px 12px; border-radius: 9999px;
-  background: var(--tint); color: var(--tint-yazi);
+  color: var(--tint-yazi);
   font-family: var(--f-mono); font-size: 12px; line-height: 16px; font-weight: 500;
 }
-.hap-notr { background: transparent; border: 1px solid var(--cizgi); color: var(--yazi-ikincil); }
+.hap-notr { color: var(--yazi-ikincil); }
 .cipler { display: flex; flex-wrap: wrap; gap: 6px; }
 .cip {
   padding: 2px 8px; border-radius: var(--r-sm);
@@ -146,11 +146,7 @@ p { margin: 0; }
   font-family: var(--f-mono); font-size: 12px; line-height: 16px; font-weight: 500;
 }
 .etiket { font-size: 13px; line-height: 18px; font-weight: 500; color: var(--yazi-ikincil); }
-.sayac {
-  display: inline-flex; padding: 2px 10px; border-radius: 9999px;
-  background: var(--tint); color: var(--tint-yazi);
-  font-family: var(--f-mono); font-size: 12px; line-height: 16px; font-weight: 500;
-}
+.sayac { font-family: var(--f-mono); font-size: 14px; line-height: 20px; font-weight: 500; color: var(--tint-yazi); }
 
 /* Düğmeler */
 .dugme {
@@ -181,12 +177,6 @@ p { margin: 0; }
 .ust-ic { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .marka { display: flex; align-items: center; gap: 10px; color: var(--yazi); text-decoration: none; transition: color var(--gecis); }
 .marka:hover { color: var(--ana-yazi); }
-.marka-isaret {
-  width: 32px; height: 32px; border-radius: 9999px;
-  background: var(--ana); color: var(--ana-ustu);
-  font-family: var(--f-mono); font-size: 13px; font-weight: 500;
-  display: flex; align-items: center; justify-content: center;
-}
 .marka-ad { font-family: var(--f-baslik); font-size: 18px; line-height: 24px; font-weight: 600; }
 .menu { display: flex; align-items: center; gap: 24px; }
 .menu a {
@@ -386,7 +376,6 @@ p { margin: 0; }
   .bolum { padding: 32px 0; }
   .yigin { gap: 24px; }
   .ust-ic { height: 56px; gap: 8px; }
-  .marka-isaret { width: 28px; height: 28px; font-size: 12px; }
   .marka-ad { font-size: 14px; line-height: 20px; }
   .menu-dugme { display: inline-flex; }
   .menu {
